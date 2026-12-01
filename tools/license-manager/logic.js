@@ -11,7 +11,7 @@ export const SKUS = {
 
 export const DEFAULT_MAX = 500; // 單次執行預設上限；預演畫面可調高，但不超過 HARD_MAX（2026-11-25 Steve 要測極限，原本固定 30）
 export const HARD_MAX = 3000;
-export const SETTLE_SECONDS = 15; // 收回後、指派前先等幾秒（Google 寫入約 10～20 秒才讀得到）
+export const SETTLE_SECONDS = 8; // 收回後、指派前先等幾秒（Google 寫入約 10～20 秒才讀得到）
 export const QUOTA_RETRY_WAITS =[5, 10, 20, 40, 60]; // 剛收回的位子要幾秒才釋出（2026-11-22 實測）
 
 export function parseEmails(text) {
@@ -290,6 +290,28 @@ export function parsePasted(text, defaultAction = "add") {
     for (const email of emails) if (!seen.has(email)) { seen.add(email); out.push({ email, action }); }
   }
   return out;
+}
+
+// 貼上後的檢查報告（防呆）：items 同 parsePasted；dup＝重複被合併幾個；glued＝疑似兩個信箱黏在一起的片段；bad＝有 @ 但格式不對的片段。
+// 不含 @ 的普通文字（標題、動作字）不算問題，靜默略過。
+export function pasteReport(text, defaultAction = "add") {
+  const items = parsePasted(text, defaultAction);
+  const tokens = String(text ?? "").split(/[\s,;，；]+/).filter(Boolean);
+  let valid = 0; const glued = [], bad = [];
+  for (const t of tokens) {
+    if (cleanEmail(t)) { valid++; continue; }
+    const at = (t.match(/@/g) || []).length;
+    if (at > 1) glued.push(t); else if (at === 1) bad.push(t);
+  }
+  return { items, dup: Math.max(0, valid - items.length), glued, bad };
+}
+export function pasteMessage(rep) {
+  const parts = [`辨識到 ${rep.items.length} 個信箱`];
+  if (rep.dup) parts.push(`重複 ${rep.dup} 個已合併`);
+  const cut = (a) => a.slice(0, 3).join("、") + (a.length > 3 ? ` 等 ${a.length} 段` : "");
+  if (rep.glued.length) parts.push(`有信箱黏在一起沒拆開（請補上空白或換行）：${cut(rep.glued)}`);
+  if (rep.bad.length) parts.push(`格式不對被略過：${cut(rep.bad)}`);
+  return parts.join("；") + "。";
 }
 
 // 表格列 -> 三份名單；回傳 {add, revoke, keep, invalid}。同一信箱重複出現時，後面的列蓋掉前面的。
