@@ -1,7 +1,7 @@
 // 步驟 2 的名單表格（像 Excel 一格一格）與匯入（上傳檔案、Google 試算表、貼上多筆）。
 // 純邏輯在 logic.js，讀檔在 sheet.js，這裡只管畫面。
-import { ACTION_LABEL, HARD_MAX, normalizeAction, cleanEmail, listsFromRows, parsePasted, detectTable, rowsFromTable } from "./logic.js?v=20261123c";
-import { openFile, googleSheetSource, demoSheetSource, pickBestTab } from "./sheet.js?v=20261123c";
+import { ACTION_LABEL, HARD_MAX, normalizeAction, cleanEmail, listsFromRows, parsePasted, detectTable, rowsFromTable } from "./logic.js?v=20261201a";
+import { openFile, googleSheetSource, demoSheetSource, pickBestTab } from "./sheet.js?v=20261201a";
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); kids.forEach((k) => e.append(k)); return e; };
@@ -45,7 +45,7 @@ export function createGrid({ notify, askConfirm, getSheetsToken, isDemo, license
     });
     inp.addEventListener("paste", (ev) => {
       const text = ev.clipboardData?.getData("text") || "";
-      if (!/[\r\n\t]/.test(text.trim())) return; // 單一信箱照一般貼上
+      if (!/[\s,;，；]/.test(text.trim())) return; // 單一信箱照一般貼上；有換行、空白、逗號、分號就自動拆成多列
       ev.preventDefault();
       const items = parsePasted(text, r.action);
       if (!items.length) return notify("warn", "貼上的內容裡找不到電子郵件。");

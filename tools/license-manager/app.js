@@ -1,7 +1,7 @@
 // 畫面與流程：四步一頁。邏輯在 logic.js，與 Google 溝通在 api.js。
-import { SKUS, DEFAULT_MAX, HARD_MAX, planMany, totalCounts, checkAvailable, verifyMany, executeMany, licensesOf } from "./logic.js?v=20261123c";
-import { createGrid } from "./grid.js?v=20261123c";
-import { downloadXlsx } from "./export.js?v=20261123c";
+import { SKUS, DEFAULT_MAX, HARD_MAX, planMany, totalCounts, checkAvailable, verifyMany, executeMany, licensesOf } from "./logic.js?v=20261201a";
+import { createGrid } from "./grid.js?v=20261201a";
+import { downloadXlsx } from "./export.js?v=20261201a";
 import { realApi, demoApi } from "./api.js?v=20261126a";
 import { CLIENT_ID } from "./config.js?v=20261127f";
 
@@ -173,7 +173,7 @@ $("btnRun").onclick = async () => {
     maxChanges: maxValue(),
     onLicense: (p) => { if (many) line(`── ${p.name} ──`, "l-wait"); },
     onRow: (r) => { state.rows.push(r); line(`${r.time}  ${OP_LABEL[r.op]}  ${many ? r.license + "  " : ""}${r.email}  ${r.result === "ok" ? "成功" + (r.note ? "（" + r.note + "）" : "") : "失敗（" + r.kind + "）" + (r.message || "")}`, r.result === "ok" ? `l-${r.op}` : "l-fail"); },
-    onWait: (e) => line(`      剛收回的位子還沒釋出，稍後重試 ${e}`, "l-wait"),
+    onWait: (e, w) => line(e ? `      剛收回的位子還沒釋出，稍後重試 ${e}` : `      收回完成，等 ${w} 秒讓位子釋出，再開始指派…`, "l-wait"),
   });
   line(`\n完成：成功 ${result.ok}、失敗 ${result.failed}${result.stopped ? "，已停手：" + result.stopped : ""}${result.notRun.length ? "；還沒做：" + result.notRun.join("、") : ""}`, result.failed ? "l-fail" : "l-ok");
   let problems = [];

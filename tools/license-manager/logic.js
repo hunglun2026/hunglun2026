@@ -11,7 +11,8 @@ export const SKUS = {
 
 export const DEFAULT_MAX = 500; // 單次執行預設上限；預演畫面可調高，但不超過 HARD_MAX（2026-11-25 Steve 要測極限，原本固定 30）
 export const HARD_MAX = 3000;
-export const QUOTA_RETRY_WAITS = [5, 10, 20, 40, 60]; // 剛收回的位子要幾秒才釋出（2026-11-22 實測）
+export const SETTLE_SECONDS = 15; // 收回後、指派前先等幾秒（Google 寫入約 10～20 秒才讀得到）
+export const QUOTA_RETRY_WAITS =[5, 10, 20, 40, 60]; // 剛收回的位子要幾秒才釋出（2026-11-22 實測）
 
 export function parseEmails(text) {
   const seen = new Set();
@@ -89,7 +90,7 @@ export function verifyAfter(actions, holdersNow) {
 
 // 執行：api = {addLicense(email), removeLicense(email)}；回傳 {ok, failed, stopped, rows}
 export const CONCURRENCY = 5; // 同一類動作（全部收回、全部指派）同時送幾筆；Google 有頻率限制，太多會被擋（2026-11-26 原本一筆一筆做，10 筆要 25 秒）
-export async function execute(actions, api, { maxChanges = DEFAULT_MAX, concurrency = CONCURRENCY, sleep = (s) => new Promise((r) => setTimeout(r, s * 1000)), onRow = () => {}, onWait = () => {} } = {}) {
+export async function execute(actions, api, { maxChanges = DEFAULT_MAX, concurrency = CONCURRENCY, settle = SETTLE_SECONDS, sleep = (s) => new Promise((r) => setTimeout(r, s * 1000)), onRow = () => {}, onWait = () => {} } = {}) {
   const todo = actions.filter((a) => a.op === "add" || a.op === "remove");
   if (todo.length > maxChanges) throw new Error(`要異動 ${todo.length} 位，超過上限 ${maxChanges}，已中止`);
   const result = { ok: 0, failed: 0, already: 0, stopped: "", rows: [] };
@@ -123,8 +124,11 @@ export async function execute(actions, api, { maxChanges = DEFAULT_MAX, concurre
     };
     await Promise.all(Array.from({ length: Math.min(concurrency, list.length) }, lane));
   };
-  await wave(todo.filter((a) => a.op === "remove"));   // 先全部收回，位子才會空出來
-  if (!result.stopped) await wave(todo.filter((a) => a.op === "add"));
+  const removes = todo.filter((a) => a.op === "remove"), adds = todo.filter((a) => a.op === "add");
+  await wave(removes);   // 先全部收回，位子才會空出來
+  // 收回後 Google 要 10 到 20 秒才釋出位子：有收回又有指派時，先等一下再指派（2026-12-01 Steve 要求），不夠才靠下面的退避重試
+  if (!result.stopped && removedAny && adds.length && settle > 0) { onWait("", settle); await sleep(settle); }
+  if (!result.stopped) await wave(adds);
   return result;
 }
 
@@ -279,9 +283,11 @@ export function parsePasted(text, defaultAction = "add") {
   const out = [], seen = new Set();
   for (const line of lines) {
     const cells = line.split(/[\s,;，；]+/).filter((x) => x !== "");
-    let email = "", action = defaultAction;
-    for (const c of cells) { const e = cleanEmail(c); if (e && !email) email = e; else { const a = normalizeAction(c); if (a) action = a; } }
-    if (email && !seen.has(email)) { seen.add(email); out.push({ email, action }); }
+    let action = defaultAction;
+    const emails = [];
+    for (const c of cells) { const e = cleanEmail(c); if (e) emails.push(e); else { const a = normalizeAction(c); if (a) action = a; } }
+    // 一列裡有多個信箱（例如整串用空白、逗號貼在同一行）：每個信箱各自一列，套同一個動作
+    for (const email of emails) if (!seen.has(email)) { seen.add(email); out.push({ email, action }); }
   }
   return out;
 }
