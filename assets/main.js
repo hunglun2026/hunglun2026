@@ -215,6 +215,13 @@ const themeToggle=document.getElementById("themeToggle");function syncThemeIcon(
   var GA_ID="G-98E81H81F6";
   // 只在正式網域送資料：本機測試（localhost）與 .pages.dev 預覽網址不記，避免污染數字
   if(!/(^|\.)hunglun\.com$/.test(location.hostname))return;
+  // 內部瀏覽器旗標：網址加 ?internal=1 開一次，這個瀏覽器之後不再送資料；?internal=0 取消。
+  // GA4 沒有 IP 過濾時，自己與同事的點擊會混進詢問數字（2026-12-02 發現 Direct 15 人貢獻 112 次事件）
+  try{
+    var q=/[?&]internal=([01])(&|$)/.exec(location.search);
+    if(q){q[1]==="1"?localStorage.setItem("hunglun-internal","1"):localStorage.removeItem("hunglun-internal")}
+    if(localStorage.getItem("hunglun-internal")==="1"){window["ga-disable-"+GA_ID]=true;return}
+  }catch(e){}
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){window.dataLayer.push(arguments)};
   window.gtag("js",new Date());

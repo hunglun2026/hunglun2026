@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.59（2026-12-02）
+
+GA4 新增內部瀏覽器旗標：網址加 `?internal=1` 開一次，該瀏覽器之後不再送資料（`?internal=0` 取消），避免自己與同事的點擊混進詢問數字。`assets/main.js` 升 v39。
+
 ## v1.43.58（2026-12-02）
 
 Classroom 分類頁（`/knowledge/topic/classroom`）頁首新增官方入口區塊：「前往 Google Classroom 登入」按鈕（連到 classroom.google.com）、登入網址說明，以及登不進去、登入步驟、學生加入課程三個連結。分類頁產生器新增可選的 `entry` 欄位。
