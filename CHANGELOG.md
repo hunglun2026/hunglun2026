@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.72（2026-12-02）
+
+健檢後修正事實寫法：`knowledge/gemini` 補上 11/3 Google 宣布 K-12 學生帳號之後改預設關閉的註記並連到說明文，「個人版訓練模型」改成依官方隱私權專區的說法（可在設定控管），更新日期與 dateModified 統一為 2026-12-02；`services/google-ai-pro` 的訓練模型說法改為「依 Google Workspace 承諾，未經客戶事先許可或指示不會用於訓練」，拿掉未附來源的 GDPR、ISO 27001 字樣，「Gemini Pro 教育版」改為官方名稱 Google AI Pro for Education。
+
 ## v1.43.71（2026-12-02）
 
 新增知識庫文章 `/knowledge/google-earth-teachers`「Google Earth 老師怎麼用？建專案、標記與分享給學生」（數位學習軟體與網站，Google 表單、日曆與協作平台）。依 Google Earth 說明四頁核對，官方繁中頁目前顯示英文原文，文章內已註明；教育版帳號是否需要管理員開啟官方沒寫，標無法確認。重建自架字型子集（補上衛、矩、釘與舊缺 6 字），字型 ?v=102、style.css ?v=20261128 全站一起升。
