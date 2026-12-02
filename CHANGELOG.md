@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.62（2026-12-02）
+
+新增知識庫文章 `/knowledge/youtube-video-restricted`「此影片已被限制怎麼辦？學校帳號看不到 YouTube 的原因」（分類：Google 與 AI 導入，小分組：Google 帳號與管理）。依 Google Workspace 管理員說明四頁逐項核對；官方沒有列出提示的完整文字，文章內已標明。
+
 ## v1.43.61（2026-12-02）
 
 依「身分層」思維調整兩頁開頭：`workspace-editions` 標題改為「Google Workspace 教育版續約怎麼決定？方案比較與授權變更」，開頭改成替學校決定續約的人要能向校長說清楚的三件事；`google-ai-pro-for-education` 只在開頭加一句校長問要不要買時的回答依據，標題不動（該頁主力字排名 3.3、點閱率 26.7%）。頁面事實內容沒有變動。
