@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.66（2026-12-02）
+
+新增知識庫文章 `/knowledge/classroom-student-groups`「Classroom 學生群組怎麼建？分組派作業、授權與上限」（Google Classroom，單篇主題與疑難排解），依官方「管理學生群組」說明核對；官方沒列出進階版授權是哪些版本，文章內已標無法確認。`classroom-features` 差異化指派段補上連結。
+
 ## v1.43.65（2026-12-02）
 
 `account-lifecycle`、`two-step-verification` 延伸閱讀補上連到 `school-account-forgot-password` 的連結。
