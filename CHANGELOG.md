@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.64（2026-12-02）
+
+新增知識庫文章 `/knowledge/school-account-forgot-password`「學校 Google 帳號忘記密碼怎麼辦？誰能重設、怎麼找管理員」（Google 與 AI 導入，Google 帳號與管理）。依 Google Workspace 管理員說明與 Classroom 說明四頁核對。
+
 ## v1.43.63（2026-12-02）
 
 `google-admin` 延伸閱讀與 `classroom-admin-setup` 內文補上連到 `youtube-video-restricted` 的連結。

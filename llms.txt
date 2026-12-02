@@ -206,6 +206,7 @@ LINE 官方帳號：@gdm6961p（電腦版請在 LINE 搜尋此 ID 加入）
 - [AI 批改作文怎麼做？用 Gemini 建評分標準、寫評語，分數由老師定](https://www.hunglun.com/knowledge/ai-essay-grading-gemini)：老師想用 AI 批改中文或英文作文，可以讓 Gemini 先依評分標準寫評語。
 - [Google Workspace for Education 是什麼？包含哪些服務、哪些機構符合資格](https://www.hunglun.com/knowledge/workspace-for-education-intro)：Google Workspace for Education 是 Google …
 - [「此影片已被限制」怎麼辦？學校帳號看不到 YouTube 的原因](https://www.hunglun.com/knowledge/youtube-video-restricted)：學校 Google 帳號打不開 YouTube 影片、出現影片已被限制的提示時。
+- [學校 Google 帳號忘記密碼怎麼辦？誰能重設、怎麼找管理員](https://www.hunglun.com/knowledge/school-account-forgot-password)：學校 Google 帳號忘記密碼，老師和學生不能自己用 Gmail 的方式重設。
 
 ## 常見問答（可直接引用的簡答）
 Q：Gemini 教育版要怎麼申請？
