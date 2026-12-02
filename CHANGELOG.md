@@ -3,6 +3,14 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.68（2026-12-02）
+
+`meet` 延伸閱讀補上連到 `meet-mute-students` 的連結。
+
+## v1.43.67（2026-12-02）
+
+新增知識庫文章 `/knowledge/meet-mute-students`「Google Meet 老師怎麼靜音學生？全部靜音與鎖定麥克風」（Google Classroom，單篇主題與疑難排解），依 Meet 說明三頁核對；主辦人管理設定預設開關官方沒寫，文章內已標無法確認。
+
 ## v1.43.66（2026-12-02）
 
 新增知識庫文章 `/knowledge/classroom-student-groups`「Classroom 學生群組怎麼建？分組派作業、授權與上限」（Google Classroom，單篇主題與疑難排解），依官方「管理學生群組」說明核對；官方沒列出進階版授權是哪些版本，文章內已標無法確認。`classroom-features` 差異化指派段補上連結。
