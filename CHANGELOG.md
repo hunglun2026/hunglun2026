@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.61（2026-12-02）
+
+依「身分層」思維調整兩頁開頭：`workspace-editions` 標題改為「Google Workspace 教育版續約怎麼決定？方案比較與授權變更」，開頭改成替學校決定續約的人要能向校長說清楚的三件事；`google-ai-pro-for-education` 只在開頭加一句校長問要不要買時的回答依據，標題不動（該頁主力字排名 3.3、點閱率 26.7%）。頁面事實內容沒有變動。
+
 ## v1.43.60（2026-12-02）
 
 `gemini`、`gemini-free-for-teachers-students` 延伸閱讀補上「Google AI Pro for Education 費用怎麼算」與「學校 AI 軟體怎麼採購」兩張卡片；`google-ai-pro-for-education` 補採購卡片。原因：GA4 顯示有詢問轉化的是採購與服務類頁面，高流量的 Gemini 教學頁原本沒有連過去。

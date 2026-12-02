@@ -2516,7 +2516,7 @@ https://www.hunglun.com/knowledge/google-ai-pro-for-education
 
 教學資源 ／ Google 與 AI 導入 ／ Google AI Pro for Education 是什麼
 Google AI Pro for Education 是什麼？學校方案與功能一次看懂
-寫給正在評估要不要買 Google AI Pro for Education 的學校，先把「它到底是什麼」講清楚。
+寫給正在評估要不要買 Google AI Pro for Education 的學校。校長或主任問你「這個要不要買」時，你需要能直接回答的依據：它是什麼、誰有資格、跟學校現有帳號差在哪。先把「它到底是什麼」講清楚。
 這篇適合：資訊組長、教學組長、教務主任，以及負責編列 AI 授權預算的行政人員。
 作者：Steve Shen｜最後更新：2026 年 10 月 5 日
 下一篇：Google AI Pro 與 Workspace 教育版差在哪 →
@@ -5518,7 +5518,7 @@ Gemini 方案比較
 
 ---
 
-## Google Workspace 教育版：教育部選購名單序號、方案比較與授權變更｜鴻綸科技
+## Google Workspace 教育版續約怎麼決定？方案比較與授權變更｜鴻綸科技
 
 https://www.hunglun.com/knowledge/workspace-editions
 
@@ -5529,7 +5529,7 @@ Google Workspace 教育版版本比較與授權變更
 作者：Steve Shen｜最後更新：2026 年 10 月 5 日
 下一篇：學校 Google 帳號怎麼申請 →
 教育部選購名單產品序號：Plus 1152-0284、T&L Upgrade 1152-0283、T&L Add-on 1152-0280完整對照表 →
-如果貴校最近在準備續約，會發現計價方式跟前幾年不一樣了。Google 在 2025 到 2026 年間調整了教育版的授權模式，其中影響最大的是取消了教職員免費授權的搭配配額，以及 Plus 改為單一授權類型。
+要替學校決定續約，你需要的不是一張價目表，而是能向校長說清楚三件事：哪些功能真的用得到、哪些授權變更會影響預算、續約前該先做哪四件事。先看變更：貴校最近準備續約的話，會發現計價方式跟前幾年不一樣了。Google 在 2025 到 2026 年間調整了教育版的授權模式，其中影響最大的是取消了教職員免費授權的搭配配額，以及 Plus 改為單一授權類型。
 不過同期也有方向相反的好消息：2026 年起部分 Gemini 功能已下放到含免費版在內的多個方案，不再是付費專屬，詳見下方第五節。
 這篇先說明各方案的定位差異，再整理這次變更的時間點與實際影響。文中不列具體金額，因為各地區與各合作夥伴的方案不同，實際報價請洽詢確認；授權細節請以 Google 官方定價與授權說明為準。
 老師每天實際操作的介面是 Classroom，設定與版本差異見 Google Classroom 完全指南。
@@ -15754,7 +15754,7 @@ Google Workspace for Education 是什麼？包含哪些服務、哪些機構符�
 授權（Licenses）：不同類型的授權有不同功能，用來更細地管理使用者。
 二、要付費嗎？
 官方說明：Education Fundamentals 對所有符合資格的機構免費，提供 Google Docs、Classroom、Meet、Gmail、Forms、Chat 等應用程式。另外有付費方案，加上儲存空間、AppSheet、Colab 等加購項目。
-付費方案的名稱與台灣實際可訂購的版本，會隨 Google 公告調整，官方英文頁的方案列表有時會落後於通路現況。要確認學校現在能訂購什麼，請看我們另一篇 Google Workspace 教育版：教育部選購名單序號、方案比較與授權變更，或向授權夥伴確認。
+付費方案的名稱與台灣實際可訂購的版本，會隨 Google 公告調整，官方英文頁的方案列表有時會落後於通路現況。要確認學校現在能訂購什麼，請看我們另一篇 Google Workspace 教育版續約怎麼決定？方案比較與授權變更，或向授權夥伴確認。
 三、核心服務有哪些
 官方把服務分成三類，差別在「受哪份條款管」，這對學校評估資料與隱私很重要：
 核心服務（Core Services）：Gmail、Calendar、Classroom、Assignments、Contacts、Drive、Docs、Forms、Groups、Sheets、Sites、Slides、Chat、Meet、Vault、Chrome Sync、Gemini for Education、Gemini Notebook。受 Google Workspace for Education 服務條款規範。
@@ -15802,7 +15802,7 @@ Workspace for Education 的核心服務有哪些？
 作者：Steve Shen｜最後更新：2026 年 11 月 24 日（功能與限制以 Google 當期官方說明為準）
 延伸閱讀
 學校 Google 帳號怎麼申請？Workspace 教育版資格與流程 →
-Google Workspace 教育版：教育部選購名單序號、方案比較與授權變更 →
+Google Workspace 教育版續約怎麼決定？方案比較與授權變更 →
 Google AI Pro for Education 與 Workspace 教育版差在哪 →
 學校 Google 帳號管理 SOP：新生建檔、畢業轉出與停權 →
 教學資源總覽 →
