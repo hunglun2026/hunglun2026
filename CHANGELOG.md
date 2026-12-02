@@ -3,9 +3,13 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.76（2026-12-02）
+
+`tools/training/vibe-coding` 的講師署名簡化為「Steve」，移除結構化資料中的別名，不公開中文本名。
+
 ## v1.43.75（2026-12-02）
 
-作者結構化資料統一：同一個作者實體（/author/steve-shen#person）的職稱全站一致為「Google 認證講師」。13 篇 insights 補上 jobTitle 與 worksFor；`tools/training/vibe-coding` 的課程講師原本是沒有 @id 的另一個人物，改為連到同一作者實體，頁面上的「沈軒志 Steve」字樣不動，放入 alternateName。
+作者結構化資料統一：同一個作者實體（/author/steve-shen#person）的職稱全站一致為「Google 認證講師」。13 篇 insights 補上 jobTitle 與 worksFor；`tools/training/vibe-coding` 的課程講師原本是沒有 @id 的另一個人物，改為連到同一作者實體，頁面上的講師名稱也一併簡化為「Steve」，不公開中文本名。
 
 ## v1.43.74（2026-12-02）
 
