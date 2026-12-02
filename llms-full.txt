@@ -965,6 +965,8 @@ https://www.hunglun.com/tools/training
 用最簡單的應用程式，了解 Vibe Coding 的邏輯
 歷次研習講義
 點日期或研習名稱就能開啟當場講義：新的在最上面。
+2026/12/01
+國立新營高級中學 AI 研習
 2026/11/21
 嘉義市私立東吳高級工業家事職業學校 Google AI Pro 研習
 2026/11/12
@@ -1680,6 +1682,9 @@ https://www.hunglun.com/knowledge/topic/classroom
 Google Classroom 教學
 從建立課程到成績結算，Classroom 在校園實際會用到的功能與卡關排除。共 16 篇，每篇都是獨立網址，方便查找與分享。
 適合：老師與管理員，要用 Classroom 開課、派作業、排除問題。
+前往 Google Classroom 登入
+登入網址是 classroom.google.com（Google 官方網站），請用學校配發的帳號登入，學校的課程不能用個人 Gmail 進。本站是教學資源網站，不是 Google 官方入口。
+常見卡關：登不進去怎麼辦｜電腦、手機與學生怎麼登入｜學生加入課程
 全部 121
 Google 與 AI 導入 41
 Gemini 教育版與 Notebook 31
