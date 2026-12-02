@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.71（2026-12-02）
+
+新增知識庫文章 `/knowledge/google-earth-teachers`「Google Earth 老師怎麼用？建專案、標記與分享給學生」（數位學習軟體與網站，Google 表單、日曆與協作平台）。依 Google Earth 說明四頁核對，官方繁中頁目前顯示英文原文，文章內已註明；教育版帳號是否需要管理員開啟官方沒寫，標無法確認。重建自架字型子集（補上衛、矩、釘與舊缺 6 字），字型 ?v=102、style.css ?v=20261128 全站一起升。
+
 ## v1.43.70（2026-12-02）
 
 `gemini-student-safety`、`classroom-guardian-summary` 補上連到 `gemini-child-family-link` 的連結。
