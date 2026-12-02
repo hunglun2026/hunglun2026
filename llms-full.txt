@@ -2591,6 +2591,8 @@ Google AI Pro for Education 與 Workspace 教育版差在哪？
 Fundamentals、Plus 與 AI Pro 的 Gemini 功能比較表。
 Google AI Pro for Education 費用怎麼算？學校採購前先看這些
 影響總額的因素、年約與月繳、編預算清單。
+學校 AI 軟體怎麼採購
+共同供應契約、詢價 10 問、資安確認與驗收，附請購規格書範本。
 Gemini 教育版怎麼用？學校導入與管理設定
 學生與老師實際能做什麼、管理員要設定什麼。
 學校 Google 帳號怎麼申請
@@ -3439,6 +3441,10 @@ Gemini 免費個人帳號 10 月 9 日起只剩 Flash-Lite
 個人帳號調整的內容與學校該做的事。
 Google AI Pro for Education 是什麼？
 什麼情況需要加購、跟一般教育版差在哪。
+Google AI Pro for Education 費用怎麼算
+學校要買時，授權人數、年約或月繳與編預算前要準備的資料。
+學校 AI 軟體怎麼採購
+共同供應契約、詢價 10 問、資安確認與驗收，附請購規格書範本。
 Gemini 管理員設定
 管理主控台怎麼為師生開啟 Gemini。
 Gemini 學生專區開放教育版：沒有獨立開關
@@ -6363,6 +6369,10 @@ Gemini 教育版是免費的嗎？
 更多 Google 與 AI 相關知識。
 Google AI Pro for Education 是什麼
 加購在 Workspace 教育版上的 AI 方案，功能與適用對象。
+Google AI Pro for Education 費用怎麼算
+學校要買時，授權人數、年約或月繳與編預算前要準備的資料。
+學校 AI 軟體怎麼採購
+共同供應契約、詢價 10 問、資安確認與驗收，附請購規格書範本。
 Gemini 生態系教學：10 篇系列文章
 從打開網頁第一次提問，到 Vids、Flow 生影片，實際操作圖解教學。
 用 Gemini 備課：教案、簡報實際生成教學

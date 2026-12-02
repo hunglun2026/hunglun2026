@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.60（2026-12-02）
+
+`gemini`、`gemini-free-for-teachers-students` 延伸閱讀補上「Google AI Pro for Education 費用怎麼算」與「學校 AI 軟體怎麼採購」兩張卡片；`google-ai-pro-for-education` 補採購卡片。原因：GA4 顯示有詢問轉化的是採購與服務類頁面，高流量的 Gemini 教學頁原本沒有連過去。
+
 ## v1.43.59（2026-12-02）
 
 GA4 新增內部瀏覽器旗標：網址加 `?internal=1` 開一次，該瀏覽器之後不再送資料（`?internal=0` 取消），避免自己與同事的點擊混進詢問數字。`assets/main.js` 升 v39。
