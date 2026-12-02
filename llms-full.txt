@@ -1386,14 +1386,14 @@ Chromebook 選購指南
 校園資安事件通報與處理流程
 看全部 6 篇 →
 最新上線
+Google 與 AI 導入Workspace 教育版版本比較 新四個方案怎麼選、2025–2026 授權變更與續約重點。2026/12/02
 Google 與 AI 導入學校帳號 YouTube 影片被限制 新限制來自管理控制台還是學校網路，老師先確認什麼，管理員怎麼開放特定影片。2026/12/02
 Google 與 AI 導入學校 Google 帳號忘記密碼 新誰能重設、管理員怎麼操作、不知道管理員是誰怎麼找，附學生帳號的限制。2026/12/02
+Google 與 AI 導入Google AI Pro for Education 是什麼？學校方案與功能一次看懂 新加購在 Workspace 教育版上的 AI 方案，功能、適用對象與評估前要確認的事。2026/12/02
 Gemini 教育版與 Notebook孩子用 Gemini：學校帳號與 Family Link 新家長帳號與學校帳號誰能管 Gemini，官方的年齡規定與額外保護，以及官方說法不一致的地方。2026/12/02
 Google ClassroomClassroom 學生群組 新分組派作業的步驟，加上授權限制、人數上限與學生看不到什麼。2026/12/02
 Google ClassroomGoogle Meet 靜音學生 新單獨靜音、全部靜音、鎖定麥克風的步驟，加上教育版誰有權限、為什麼不能替學生解除靜音。2026/12/02
 數位學習軟體與網站Google Earth 老師怎麼用 新建專案、加地標與路線、分享給學生的步驟，加上官方列出的限制與舊檔搬移期限。2026/12/02
-Google 與 AI 導入Google Workspace for Education 是什麼 新核心服務清單、誰符合資格、年齡限制與管理員能控制的事。2026/11/24
-Google 與 AI 導入AI 批改作文怎麼做 新用 Gemini 依評分標準寫作文評語，附提示詞範本與老師該自己判斷的地方。2026/11/24
 全部文章 127
 依主題分段，顏色對應上面的主題卡片。
 Google 與 AI 導入 43Gemini 教育版與 Notebook 32Google Classroom 18數位學習軟體與網站 20設備選型與採購 8資安與個資法遵 6
@@ -1401,7 +1401,7 @@ Google 與 AI 導入 43
 Google 帳號與管理 13
 Google for Education 指南Google for Education、Workspace 基礎版/進階版差異。2026/08/04
 學校 Google 帳號怎麼申請官方資格條件、不符資格的機構清單、四個申請步驟、網域驗證卡關與 Gemini 開通位置。2026/08/27
-Workspace 教育版版本比較四個方案怎麼選、2025–2026 授權變更與續約重點。2026/08/04
+Workspace 教育版版本比較 新四個方案怎麼選、2025–2026 授權變更與續約重點。2026/12/02
 Google 管理主控台設定指南OU 與群組怎麼分、帳號大量匯入、Chrome 政策在哪一頁、裝置怎麼盤點。2026/08/11
 帳號生命週期管理開學前新生批次建檔、畢業前離校學生帳號處理，整理成可重複照做的年度時程表。2026/08/29
 學校 Google 帳號畢業後還能用嗎？資料轉移與刪除由學校決定能不能用；停用與刪除的差別、用 Takeout 轉出雲端硬碟與 Gmail 的步驟、哪些轉不走。2026/10/21
@@ -1413,7 +1413,7 @@ Google Workspace for Education 是什麼 新核心服務清單、誰符合資格
 學校帳號 YouTube 影片被限制 新限制來自管理控制台還是學校網路，老師先確認什麼，管理員怎麼開放特定影片。2026/12/02
 學校 Google 帳號忘記密碼 新誰能重設、管理員怎麼操作、不知道管理員是誰怎麼找，附學生帳號的限制。2026/12/02
 Google AI Pro for Education 方案 6
-Google AI Pro for Education 是什麼？學校方案與功能一次看懂加購在 Workspace 教育版上的 AI 方案，功能、適用對象與評估前要確認的事。2026/10/02
+Google AI Pro for Education 是什麼？學校方案與功能一次看懂 新加購在 Workspace 教育版上的 AI 方案，功能、適用對象與評估前要確認的事。2026/12/02
 Google AI Pro for Education 費用怎麼算？學校採購前先看這些影響總額的四個因素、年約與月繳，以及編預算清單。2026/10/02
 Google AI Pro for Education 與 Workspace 教育版差在哪？Fundamentals、Plus 與 AI Pro 的 Gemini 功能比較，已有 Workspace 還要不要加購。2026/10/02
 老師可以免費用 Gemini 嗎？教師與學生方案、學校帳號額度一次看懂老師用學校帳號就能免費用 Gemini；學生優惠、學校帳號額度與對話記錄規則一次整理。2026/10/06
@@ -1455,7 +1455,7 @@ Gemini 系列教學 10
 5．Classroom 裡的 Gemini 怎麼用學生端的情境化提示、老師端的評分量表生成、管理員要開哪個開關。2026/09/13
 6．管理員視角：Admin Console 怎麼開通與管控 Gemini開通位置、對話記錄設定、逐一應用程式的開關，附管理主控台截圖。2026/09/13
 7．Google Vids 怎麼用：AI 生成教學影片把講義或簡報變成一支有旁白、有轉場的教學影片。2026/09/14
-8．Google Flow（Veo）怎麼用：AI 生成影片片段用文字或照片生成一段電影感的動態影片素材。2026/09/14
+8．Google Flow（Veo）怎麼用：AI 生成影片片段用文字或照片生成一段電影感的動態影片素材。2026/10/16
 9．Gemini 常見問題與額度限制整理把前八篇散落的額度數字整理成一份總表，加疑難排解。2026/09/14
 10．Gemini 資安與學生使用規範怎麼訂帳號界線、學生使用規範、學術誠信怎麼看，系列完結篇。2026/09/14
 Gemini Notebook 系列教學 12
@@ -1570,7 +1570,7 @@ Google 帳號與管理 13
 學校帳號怎麼申請、管理、保護與回收。
 Google for Education 指南Google for Education、Workspace 基礎版/進階版差異。2026/08/04
 學校 Google 帳號怎麼申請官方資格條件、不符資格的機構清單、四個申請步驟、網域驗證卡關與 Gemini 開通位置。2026/08/27
-Workspace 教育版版本比較四個方案怎麼選、2025–2026 授權變更與續約重點。2026/08/04
+Workspace 教育版版本比較 新四個方案怎麼選、2025–2026 授權變更與續約重點。2026/12/02
 Google 管理主控台設定指南OU 與群組怎麼分、帳號大量匯入、Chrome 政策在哪一頁、裝置怎麼盤點。2026/08/11
 帳號生命週期管理開學前新生批次建檔、畢業前離校學生帳號處理，整理成可重複照做的年度時程表。2026/08/29
 學校 Google 帳號畢業後還能用嗎？資料轉移與刪除由學校決定能不能用；停用與刪除的差別、用 Takeout 轉出雲端硬碟與 Gmail 的步驟、哪些轉不走。2026/10/21
@@ -1583,7 +1583,7 @@ Google Workspace for Education 是什麼 新核心服務清單、誰符合資格
 學校 Google 帳號忘記密碼 新誰能重設、管理員怎麼操作、不知道管理員是誰怎麼找，附學生帳號的限制。2026/12/02
 Google AI Pro for Education 方案 6
 方案內容、費用、與 Workspace 的差別，以及老師能不能免費用。
-Google AI Pro for Education 是什麼？學校方案與功能一次看懂加購在 Workspace 教育版上的 AI 方案，功能、適用對象與評估前要確認的事。2026/10/02
+Google AI Pro for Education 是什麼？學校方案與功能一次看懂 新加購在 Workspace 教育版上的 AI 方案，功能、適用對象與評估前要確認的事。2026/12/02
 Google AI Pro for Education 費用怎麼算？學校採購前先看這些影響總額的四個因素、年約與月繳，以及編預算清單。2026/10/02
 Google AI Pro for Education 與 Workspace 教育版差在哪？Fundamentals、Plus 與 AI Pro 的 Gemini 功能比較，已有 Workspace 還要不要加購。2026/10/02
 老師可以免費用 Gemini 嗎？教師與學生方案、學校帳號額度一次看懂老師用學校帳號就能免費用 Gemini；學生優惠、學校帳號額度與對話記錄規則一次整理。2026/10/06
@@ -1649,7 +1649,7 @@ Gemini 系列教學 10
 5．Classroom 裡的 Gemini 怎麼用學生端的情境化提示、老師端的評分量表生成、管理員要開哪個開關。2026/09/13
 6．管理員視角：Admin Console 怎麼開通與管控 Gemini開通位置、對話記錄設定、逐一應用程式的開關，附管理主控台截圖。2026/09/13
 7．Google Vids 怎麼用：AI 生成教學影片把講義或簡報變成一支有旁白、有轉場的教學影片。2026/09/14
-8．Google Flow（Veo）怎麼用：AI 生成影片片段用文字或照片生成一段電影感的動態影片素材。2026/09/14
+8．Google Flow（Veo）怎麼用：AI 生成影片片段用文字或照片生成一段電影感的動態影片素材。2026/10/16
 9．Gemini 常見問題與額度限制整理把前八篇散落的額度數字整理成一份總表，加疑難排解。2026/09/14
 10．Gemini 資安與學生使用規範怎麼訂帳號界線、學生使用規範、學術誠信怎麼看，系列完結篇。2026/09/14
 Gemini Notebook 系列教學 12
@@ -2530,7 +2530,7 @@ https://www.hunglun.com/knowledge/google-ai-pro-for-education
 Google AI Pro for Education 是什麼？學校方案與功能一次看懂
 寫給正在評估要不要買 Google AI Pro for Education 的學校。校長或主任問你「這個要不要買」時，你需要能直接回答的依據：它是什麼、誰有資格、跟學校現有帳號差在哪。先把「它到底是什麼」講清楚。
 這篇適合：資訊組長、教學組長、教務主任，以及負責編列 AI 授權預算的行政人員。
-作者：Steve Shen｜最後更新：2026 年 10 月 5 日
+作者：Steve Shen｜最後更新：2026 年 12 月 2 日
 下一篇：Google AI Pro 與 Workspace 教育版差在哪 →
 教育部選購名單產品序號：AI Pro 1152-0275、Gemini Notebook 1152-0282、Google Vids 1152-0287完整對照表 →
 Google AI Pro for Education 是 Google 給教育機構的 AI 加購方案，加在學校既有的 Google Workspace for Education 上，讓同一組學校帳號在 Gemini、Gemini Notebook 與 Gmail、文件、簡報等應用裡，用到更進階的模型與更高的使用額度。它不是另一套 Workspace，也不是個人訂閱的 Google AI Pro。
@@ -5539,7 +5539,7 @@ https://www.hunglun.com/knowledge/workspace-editions
 Google Workspace 教育版版本比較與授權變更
 各方案怎麼選，以及 2025–2026 授權模式變更對續約的實際影響。
 這篇適合：學校的 Google Workspace 管理員、資訊組長，以及負責校務系統與個資盤點的行政人員。
-作者：Steve Shen｜最後更新：2026 年 10 月 5 日
+作者：Steve Shen｜最後更新：2026 年 12 月 2 日
 下一篇：學校 Google 帳號怎麼申請 →
 教育部選購名單產品序號：Plus 1152-0284、T&L Upgrade 1152-0283、T&L Add-on 1152-0280完整對照表 →
 要替學校決定續約，你需要的不是一張價目表，而是能向校長說清楚三件事：哪些功能真的用得到、哪些授權變更會影響預算、續約前該先做哪四件事。先看變更：貴校最近準備續約的話，會發現計價方式跟前幾年不一樣了。Google 在 2025 到 2026 年間調整了教育版的授權模式，其中影響最大的是取消了教職員免費授權的搭配配額，以及 Plus 改為單一授權類型。

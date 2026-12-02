@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.74（2026-12-02）
+
+健檢後統一日期：`workspace-editions`、`google-ai-pro-for-education`（12/02 改過開頭）的畫面日期、dateModified、sitemap 一致為 2026-12-02；`padlet`、`gemini-flow-howto`、`gemini-notebook-howto` 以畫面上的最後更新日為準，讓 dateModified 與 sitemap 對齊（內容何時真的改過無法確認，不編日期）。
+
 ## v1.43.73（2026-12-02）
 
 `llms.txt` 修正：教學資源總篇數與各主題篇數改依資料檔自動計算（原本寫 81 篇、實際 127 篇）；條目說明改用資料檔裡完整的一句話，30 條被硬切成「…」的描述全部還原；LINE 那行補開頭「- 」；補上作者頁與隱私權政策連結；「優化」改「最佳化」。產生腳本 `sitemap/trim-llms.py` 同步改寫。
