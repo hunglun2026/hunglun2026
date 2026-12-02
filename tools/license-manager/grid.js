@@ -1,7 +1,7 @@
 // 步驟 2 的名單表格（像 Excel 一格一格）與匯入（上傳檔案、Google 試算表、貼上多筆）。
 // 純邏輯在 logic.js，讀檔在 sheet.js，這裡只管畫面。
-import { ACTION_LABEL, HARD_MAX, normalizeAction, cleanEmail, listsFromRows, pasteReport, pasteMessage, detectTable, rowsFromTable } from "./logic.js?v=20261201b";
-import { openFile, googleSheetSource, demoSheetSource, pickBestTab } from "./sheet.js?v=20261201b";
+import { ACTION_LABEL, HARD_MAX, normalizeAction, cleanEmail, listsFromRows, parsePasted, detectTable, rowsFromTable } from "./logic.js?v=20261123c";
+import { openFile, googleSheetSource, demoSheetSource, pickBestTab } from "./sheet.js?v=20261123c";
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); kids.forEach((k) => e.append(k)); return e; };
@@ -45,12 +45,12 @@ export function createGrid({ notify, askConfirm, getSheetsToken, isDemo, license
     });
     inp.addEventListener("paste", (ev) => {
       const text = ev.clipboardData?.getData("text") || "";
-      if (!/[\s,;，；]/.test(text.trim())) return; // 單一信箱照一般貼上；有換行、空白、逗號、分號就自動拆成多列
+      if (!/[\r\n\t]/.test(text.trim())) return; // 單一信箱照一般貼上
       ev.preventDefault();
-      const rep = pasteReport(text, r.action), items = rep.items;
-      if (!items.length) return notify("warn", rep.glued.length || rep.bad.length ? pasteMessage(rep) : "貼上的內容裡找不到電子郵件。");
+      const items = parsePasted(text, r.action);
+      if (!items.length) return notify("warn", "貼上的內容裡找不到電子郵件。");
       if (!r.email.trim()) rows.splice(i, 1, ...items); else rows.splice(i + 1, 0, ...items);
-      trimBlanks(); render(); notify(rep.glued.length || rep.bad.length ? "warn" : "info", pasteMessage(rep));
+      trimBlanks(); render(); notify("info", `已貼上 ${items.length} 筆。`);
     });
     inp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); body.rows[i + 1]?.querySelector("input")?.focus(); } });
     const sel = el("select", { ariaLabel: `第 ${i + 1} 列動作` });
@@ -163,10 +163,10 @@ export function createGrid({ notify, askConfirm, getSheetsToken, isDemo, license
   $("gPaste").onclick = () => { $("pasteText").value = ""; $("pasteAct").value = "add"; $("pasteDlg").showModal(); $("pasteText").focus(); };
   $("pasteNo").onclick = () => $("pasteDlg").close();
   $("pasteYes").onclick = () => {
-    const rep = pasteReport($("pasteText").value, $("pasteAct").value), items = rep.items, flagged = rep.glued.length || rep.bad.length;
+    const items = parsePasted($("pasteText").value, $("pasteAct").value);
     $("pasteDlg").close();
-    if (!items.length) return notify("warn", flagged ? pasteMessage(rep) : "沒有找到電子郵件。");
-    const { added, updated } = addRows(items); notify(flagged ? "warn" : "ok", `已加入 ${added} 列${updated ? `、更新 ${updated} 列` : ""}。` + (rep.dup || flagged ? pasteMessage(rep) : ""));
+    if (!items.length) return notify("warn", "沒有找到電子郵件。");
+    const { added, updated } = addRows(items); notify("ok", `已加入 ${added} 列${updated ? `、更新 ${updated} 列` : ""}。`);
   };
   $("gAdd").onclick = () => { rows.push(blank()); render(); body.rows[rows.length - 1].querySelector("input").focus(); };
   $("gClear").onclick = async () => {

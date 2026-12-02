@@ -209,6 +209,7 @@ LINE 官方帳號：@gdm6961p（電腦版請在 LINE 搜尋此 ID 加入）
 - [學校 Google 帳號忘記密碼怎麼辦？誰能重設、怎麼找管理員](https://www.hunglun.com/knowledge/school-account-forgot-password)：學校 Google 帳號忘記密碼，老師和學生不能自己用 Gmail 的方式重設。
 - [Classroom 學生群組怎麼建？分組派作業、授權與上限](https://www.hunglun.com/knowledge/classroom-student-groups)：Classroom 的學生群組可以把學生分成讀書會、專案小組。
 - [Google Meet 老師怎麼靜音學生？全部靜音與鎖定麥克風](https://www.hunglun.com/knowledge/meet-mute-students)：Google Meet 線上上課，學生麥克風太吵怎麼辦？整理官方說明：單獨靜音。
+- [孩子能用 Gemini 嗎？學校帳號與家長 Family Link 的差別](https://www.hunglun.com/knowledge/gemini-child-family-link)：家長想管孩子用 Gemini，要先分清楚是家長用 Family Link 管的帳…
 
 ## 常見問答（可直接引用的簡答）
 Q：Gemini 教育版要怎麼申請？

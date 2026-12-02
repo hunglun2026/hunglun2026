@@ -3,6 +3,14 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.70（2026-12-02）
+
+`gemini-student-safety`、`classroom-guardian-summary` 補上連到 `gemini-child-family-link` 的連結。
+
+## v1.43.69（2026-12-02）
+
+新增知識庫文章 `/knowledge/gemini-child-family-link`「孩子能用 Gemini 嗎？學校帳號與家長 Family Link 的差別」（Gemini 教育版與 Notebook，單篇主題與疑難排解），依 Gemini 說明兩頁核對；官方兩頁對受監護帳戶能否使用 Gemini 說法不一致，文章內並列並標無法確認。
+
 ## v1.43.68（2026-12-02）
 
 `meet` 延伸閱讀補上連到 `meet-mute-students` 的連結。
