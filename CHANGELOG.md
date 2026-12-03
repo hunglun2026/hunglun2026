@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.80（2026-12-03）
+
+Gemini 轉化入口調整（依 12/02 健檢：Gemini 兩篇自然搜尋進站約 1,080 次，讀者下一頁多去 education-apply，去服務頁與聯絡頁很少）：`knowledge/gemini` 的 h1 對齊搜尋用語改為「怎麼申請」，在重點先看後加「學校要申請或開通 Gemini？」入口（連到本頁申請段、完整申請流程、LINE），申請段加錨點 #apply；`gemini-free-for-teachers-students` 在學校開通步驟後加「轉給資訊組長」卡，附可直接轉貼的一段話；`education-apply` 在核准後三件事之後加規劃諮詢入口（導入服務、LINE）。三個入口各有 data-hl-cta 名稱（apply-top、forward-it、after-approve），GA4 可分辨點擊。
+
 ## v1.43.79（2026-12-03）
 
 作者頁 `/author/steve-shen` 補內容（正文約 314 字增至約 805 字）：新增「寫作範圍」（六個教學資源主題連結）、「所屬單位的資歷」（取自 about 已公開的公司資格，明寫不是作者個人資歷）、「鴻綸科技近期到校研習」（2026 年五場，明寫是公司辦理、不特指作者授課）；Person 結構化資料補 knowsAbout，dateModified 更新。不寫作者個人認證與經歷。
