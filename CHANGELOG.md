@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.78（2026-12-03）
+
+健檢小修：`about` 與 `google/ai-pro-campus` 各一處「無縫」改為口語；`about` 的資歷清單新增「本站文章作者」連到作者頁。
+
 ## v1.43.77（2026-12-02）
 
 組織結構化資料統一：`tools/campus`、`tools/data-search`、`tools/games` 的 Organization 名稱與網址改為標準寫法（原為「鴻綸科技 Hunglun Technology」與不含 www 的網址）；54 頁原本只用 @id 引用組織、同頁沒有定義的 publisher、provider、about、parentOrganization、worksFor，補上帶名稱、網址、logo 的完整定義；`knowledge.html` 補上 @id。完整公司資料（地址、電話、資歷）仍只放在 about 頁。
