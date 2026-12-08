@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.89（2026-12-08）
+
+新文章 `/knowledge/school-chromebook-procurement-method`（學校採購 Chromebook 要走哪種方式，行政端採購意圖）。條文取自全國法規資料庫（採購法第 3、14、47、49、93 條），金額取自工程會 111/12/23 令（公告金額 150 萬、中央機關小額採購 15 萬以下），修法進度標明是 2026/07/03 新聞報導、當時未施行。站上共同供應契約頁沒有 Chromebook 品項，文章不判斷型號是否在契約內。`knowledge/procurement` 補一條連過去。
+
 ## v1.43.88（2026-12-08）
 
 依搜尋需求調查（GSC 加 Google 台灣搜尋建議）補強：新文章 `/knowledge/google-workspace-pricing-taiwan`（Google Workspace 價格怎麼看，企業端購買意圖，數字逐項對官方定價頁與說明頁，官方沒有公布台幣價所以不寫台幣）。`gemini-lesson-planning` 標題補上「AI 備課」搜尋用語。出題與批改兩篇標題本來就含搜尋用語，不改。

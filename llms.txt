@@ -91,12 +91,12 @@
   - [Classroom 也能設定情境感知存取了](https://www.hunglun.com/insights/classroom-context-aware-access)：Google 於 2026-08-26 公告 Classroom 新增支援情境感知存取（Context-Aware Access）政策，**目前僅限 Education Plus 版本**，管理員可依使用者身分、地理位置、裝置安全狀態、IP 位址限制存取，本質是資安控制不是教學功能。站方判讀：**不建議全校統一鎖校園 IP**（學生在家寫作業、停課遠距是常態，鎖了會誤擋正常使用）；合理做法是依組織單位分層考慮，學生端優先保留彈性。這週該做：確認版本是否為 Education Plus、確認是否已對其他服務設過同類政策、要設定先在小範圍測試 OU 試跑。
   - [Gemini 圖片的浮水印可以關了](https://www.hunglun.com/insights/gemini-image-watermark)：**2026-08-14 起 Gemini 設定新增「媒體浮水印（Media watermark）」開關，使用者可自行關閉圖片、影片、音樂的可見浮水印**（適用 Nano Banana／Omni／Lyria，Gemini 與 Flow 陸續推出），不必再用第三方去浮水印工具。**SynthID 隱形浮水印與 C2PA 詮釋資料無論如何一律保留、關不掉**；法規要求可見標示的地區不適用。可把圖片丟進 Gemini 問「這是不是 AI 生成」查驗 SynthID（僅認得 Google 系工具生成的內容）。**2026-10-07 起 SynthID Detector（synthid.com，英文介面）開放所有人使用，可查 Google 與合作夥伴 OpenAI、NVIDIA、Kakao 的 SynthID（Apple 即將加入）**；查不到不代表不是 AI 生成。站方判讀：可見印關掉後，「標註 AI 生成」從浮水印問題變成學校規範問題；AI 識讀教學重心從肉眼找標記改為用工具查證。
   - [Classroom 的 Gemini 已對所有年齡學生開啟](https://www.hunglun.com/insights/gemini-classroom-all-ages)：Google 自 2026-08-10 起把 Classroom 的 Gemini 開放給所有年齡的 K-12 與高教學生（行動版 08-17 跟進），**管理主控台對所有年齡預設為開啟**；但有前提：只有原本就已開啟 Gemini in Classroom、Gemini 與 Gemini Notebook 三項的網域才會生效，先前針對未滿 18 歲關閉過的維持關閉。站方立場：**先檢查現況，不要直接關閉**（關閉不會讓學生停止使用 AI、可能誤動其他機構單位、且不同年段本來就該有不同答案）；這週該做的三件事：確認三個開關、整理 OU 年段結構、記下行動版 08-17。
-- 教學資源（128 篇實務文章的索引頁，依 6 個主題分組，每個主題都有獨立網址）：https://www.hunglun.com/knowledge
+- 教學資源（129 篇實務文章的索引頁，依 6 個主題分組，每個主題都有獨立網址）：https://www.hunglun.com/knowledge
   - [Google 與 AI 導入](https://www.hunglun.com/knowledge/topic/google-ai)：44 篇。授權方案怎麼選、AI 怎麼真的用在教學與行政上。
   - [Gemini 教育版與 Gemini Notebook](https://www.hunglun.com/knowledge/topic/gemini)：32 篇。Gemini 教育版怎麼開通與使用，以及 Gemini Notebook 的完整教學系列。
   - [數位學習軟體與網站工具](https://www.hunglun.com/knowledge/topic/web)：19 篇。校園常用的數位學習軟體怎麼選，以及網站與系統相關的實務知識。
   - [Google Classroom 教學](https://www.hunglun.com/knowledge/topic/classroom)：18 篇。從建立課程到成績結算，Classroom 在校園實際會用到的功能與卡關排除。
-  - [校園資訊設備選型與採購](https://www.hunglun.com/knowledge/topic/hardware)：8 篇。Chromebook、電腦與校園設備怎麼選、怎麼走採購流程。
+  - [校園資訊設備選型與採購](https://www.hunglun.com/knowledge/topic/hardware)：9 篇。Chromebook、電腦與校園設備怎麼選、怎麼走採購流程。
   - [校園資安與個資法遵](https://www.hunglun.com/knowledge/topic/compliance)：6 篇。個資盤點、資安事件處理與校園法遵要求。
 - 標案設備採購・台灣銀行共同供應契約（機關學校可依契約採購，站內收錄 912 筆契約品項）：https://www.hunglun.com/services/procurement
   - 六大類別各有獨立頁面：主機 https://www.hunglun.com/services/procurement/desktop、顯示器 https://www.hunglun.com/services/procurement/monitor、平板 https://www.hunglun.com/services/procurement/tablet、繪圖卡 https://www.hunglun.com/services/procurement/gpu、相機 https://www.hunglun.com/services/procurement/camera、電腦軟體 https://www.hunglun.com/services/procurement/software
@@ -105,7 +105,7 @@
 - 聯絡我們：https://www.hunglun.com/contact
 
 ## 教學資源分類頁（每頁皆為獨立問答式內容，含 Article 與 FAQPage 結構化資料）
-索引頁（128 篇的完整清單與各篇最後更新日期）：https://www.hunglun.com/knowledge
+索引頁（129 篇的完整清單與各篇最後更新日期）：https://www.hunglun.com/knowledge
 - [Google 認證教育家 Level 1／Level 2 與認證講師指南](https://www.hunglun.com/knowledge/google-certification)：Level 1／2 差別、考試形式、效期，以及認證講師申請步驟。
 - [Certified Innovator 與 Certified Coach 完整指南](https://www.hunglun.com/knowledge/google-certified-innovator-coach)：認證講師之外的兩種進階認證：創新專案領袖與一對一教師陪伴，分別考什麼、怎麼申請。
 - [學校資訊設備採購指南](https://www.hunglun.com/knowledge/procurement)：需求盤點、載具選型對照、配套規劃與驗收重點。
@@ -214,6 +214,7 @@
 - [孩子能用 Gemini 嗎？學校帳號與家長 Family Link 的差別](https://www.hunglun.com/knowledge/gemini-child-family-link)：家長帳號與學校帳號誰能管 Gemini，官方的年齡規定與額外保護，以及官方說法不一致的地方。
 - [Google Earth 老師怎麼用？建專案、標記與分享給學生](https://www.hunglun.com/knowledge/google-earth-teachers)：建專案、加地標與路線、分享給學生的步驟，加上官方列出的限制與舊檔搬移期限。
 - [Google Workspace 價格怎麼看？台灣企業買方案前先搞懂年約、彈性與版本](https://www.hunglun.com/knowledge/google-workspace-pricing-taiwan)：四個版本的價格與差異、年約和彈性方案怎麼選、官方沒有台幣價時怎麼詢價。
+- [學校採購 Chromebook 要走哪種方式？金額級距、詢價與共同供應契約怎麼判斷](https://www.hunglun.com/knowledge/school-chromebook-procurement-method)：依採購法金額級距判斷小額採購、三家報價、招標，以及共同供應契約。
 
 ## 常見問答（可直接引用的簡答）
 Q：Gemini 教育版要怎麼申請？
