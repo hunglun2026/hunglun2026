@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.85（2026-12-08）
+
+`/software` 結構化資料項目編號補成連號（Adobe 移除後 Photontree 由 8 改 7）。
+
 ## v1.43.84（2026-12-08）
 
 Adobe 知識頁 `/knowledge/adobe-education` 移除頁尾詢問區塊，並把「代理、協助、報價」說明文字（meta 描述、重點條列、內文、FAQ 與結構化資料）改成中性寫法，只留授權介紹。
