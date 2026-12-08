@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.86（2026-12-08）
+
+轉化率與排名補強（依 GSC 近 3 個月資料）：Google AI Pro 相關 10 篇（Flow、Notebook、Vids、AI Pro 授權）的詢問入口由「教師研習」或通用授權文案，改成對應搜尋意圖的「索取校園授權報價」（連 `/services/ai-pro-quote`）；Wordwall 頁入口改成採購導向（版本與產品序號、索取報價）。`google-flow-cant-login` 標題與開頭改成先回答「登入入口」，因為「google flow 登入」排名 3.2 但點擊率只有 0.8%。
+
 ## v1.43.85（2026-12-08）
 
 `/software` 結構化資料項目編號補成連號（Adobe 移除後 Photontree 由 8 改 7）。

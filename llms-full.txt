@@ -2550,10 +2550,10 @@ Google AI Pro for Education 是 Google 給教育機構的 AI 加購方案，加�
 Google AI Pro for Education 是什麼？
 Google AI Pro for Education 是 Google Workspace for Education 的加購方案（add-on），學校必須先具備符合資格的 Workspace for Education 版本，才能購買並指派授權。依 Google 管理說明（2026 年 10 月），目前適用的版本是 Education Fundamentals 與 Education Plus。授權是一人一份，由管理員指派給要使用的帳號，所以可以只開給部分教職員，不必全校一起買。
 它的前身叫「Gemini Education」，2025 年 8 月更名為 Google AI Pro for Education。查資料時若看到舊名稱，多半是還沒更新的舊文章。
-想為學校評估 Google 教育版授權方案？
-鴻綸科技是 Google for Education Professional Development Partner，協助學校規劃 Google AI Pro for Education 與 Workspace 授權導入。
-查看教育版授權服務
-加 LINE 詢問授權
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 Google AI Pro for Education 可以買給哪些人？哪些學生不能用？
 依 Google 官方管理說明，Google AI Pro for Education 只能指派給 18 歲以上的使用者。實務上等於是給教職員與大專校院學生用，國中小與高中職的未成年學生不在這個方案的範圍內。未成年學生能用的 Gemini 功能，來自學校方案本身內含的 Gemini for Education，並依年齡資格與管理員設定開放。
 這點會直接影響預算：對以未滿 18 歲學生為主的中小學，AI Pro 授權通常先從符合年齡資格的教職員需求算起。學生不是不能用 AI，而是用的是方案內含、依年齡開放的那一層。
@@ -2658,10 +2658,10 @@ Google AI Pro for Education 費用怎麼計算？
 一年期承諾（年約）每人每月單價較低，承諾期間內授權數原則上不能減少人數穩定、已確定要用一整年的學校
 按月計費（彈性方案）單價較高，可依月份調整人數先試辦一學期、人數還在變動的學校
 計費方式最後查證：2026 年 10 月 2 日，實際以 Google 官方當期公告與報價為準。
-想為學校評估 Google 教育版授權方案？
-鴻綸科技是 Google for Education Professional Development Partner，協助學校規劃 Google AI Pro for Education 與 Workspace 授權導入。
-查看教育版授權服務
-加 LINE 詢問授權
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 Google AI Pro for Education 官方價格在哪裡看？台灣學校為什麼可能不同？
 Google 在 Google for Education 方案比較頁公布 AI Pro 的計費方式與美元牌價，台灣學校實際採購金額則以當期官方資訊與授權合作夥伴報價為準。差異通常來自匯率、計費方式、授權數量，以及採購管道的作業成本。本文不提供鴻綸科技的固定單價，要編預算可以直接看 官方方案比較頁 抓量級，再依學校條件取得試算。
 授權要買給幾個人？
@@ -2752,10 +2752,10 @@ Google Workspace for Education 是學校的帳號與協作平台，分 Fundament
 Google AI Pro for Education 和 Workspace for Education 是什麼關係？
 AI Pro 是附加方案，學校必須先有 Education Fundamentals 或 Education Plus，才能加購。Workspace 版本決定的是帳號、儲存空間、管理與資安功能，以及方案內含的 Gemini 範圍；AI Pro 決定的是進階模型、更高額度與 Workspace 各應用的完整 AI 整合。
 另外有一個加購項目叫 Teaching and Learning，可以加在 Fundamentals 上，補的是教學工具，和 AI Pro 不是同一件事。
-想為學校評估 Google 教育版授權方案？
-鴻綸科技是 Google for Education Professional Development Partner，協助學校規劃 Google AI Pro for Education 與 Workspace 授權導入。
-查看教育版授權服務
-加 LINE 詢問授權
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 Education Fundamentals、Plus 和 AI Pro 有什麼差別？
 Fundamentals 已經能用 Gemini 應用程式與 Gmail 中的 Gemini，Plus 再加上文件、簡報、表單、試算表、Vids 裡的 Gemini，AI Pro 則補上進階模型、更高額度與 Meet、雲端硬碟、Chat 的完整整合。以下依 Google for Education 方案比較頁與 2026 年 BETT 公告整理。
 項目Education FundamentalsEducation Plus加購 Google AI Pro for Education
@@ -3074,10 +3074,10 @@ Flow 是什麼：Google 的 AI 影片工具，網址是 flow.google.com，用文
 Google Flow 是什麼？
 Flow 是 Google 的 AI 影片創作工具，在 flow.google.com 使用。你可以用文字描述生成一段影片，也可以上傳一張圖片讓它動起來。官方說明支援一百多種語言，包含繁體中文，不過建議提示用英文寫，結果會比較好。
 它跟 Google Vids 是兩個不同的東西：Vids 做的是有旁白、有轉場的簡報型影片，Flow 做的是一段有具體畫面的短片。差別在文章後面有整理。想看操作步驟的話，看 Google Flow 怎麼用。
-想為學校評估 Google 教育版授權方案？
-鴻綸科技是 Google for Education Professional Development Partner，協助學校規劃 Google AI Pro for Education 與 Workspace 授權導入。
-查看教育版授權服務
-加 LINE 詢問授權
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 Google Flow 免費嗎？
 可以免費試，但是有上限。Google 的點數說明頁寫得很清楚：沒有訂閱的帳號，每天可以拿到 50 點 Flow 點數，讓你試用。當天沒用完的，不會累積到隔天。
 所以免費版是「每天一點點」，不是「每個月幾次」。想固定每週做影片的話，這個額度會很快感覺不夠。
@@ -3157,10 +3157,10 @@ Vids 是什麼：Google Workspace 的影片製作工具，網址是 vids.google.
 Google Vids 是什麼？
 Vids 是 Google Workspace 內建的影片製作工具，在 vids.google.com 使用。最常見的用法是把手邊的 Google 簡報丟進去，變成有旁白、有轉場的影片，不用另外學剪輯軟體。操作步驟看 Google Vids 怎麼用。
 這篇要講的是另一件事：學校的帳號到底能用到多少 AI 功能。
-想為學校評估 Google 教育版授權方案？
-鴻綸科技是 Google for Education Professional Development Partner，協助學校規劃 Google AI Pro for Education 與 Workspace 授權導入。
-查看教育版授權服務
-加 LINE 詢問授權
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 教育版帳號能用 Vids 的 AI 功能嗎？
 要看學校的版本。Education Fundamentals 在官方表格裡，Vids 的 Gemini 功能都是「沒有」。Education Plus 與 Teaching and Learning 增購有，加購 Google AI Pro for Education 的額度最高。下面是官方說明頁的數字：
 功能FundamentalsPlus、Teaching and Learning 增購加購 AI Pro for Education
@@ -6842,10 +6842,10 @@ Gemini Notebook 是什麼？跟 NotebookLM 是同一個東西嗎？是同一個�
 學校裡談到「Gemini」，多半是指打開網頁直接聊天、問問題、生成教案那個工具。Gemini Notebook 掛的也是 Gemini 招牌，但運作邏輯完全不一樣：它不是憑自己知道什麼來回答，而是先讓你上傳指定的文件，之後所有回答都只根據這些文件來講。這個系列會把它從基礎到進階、從單一功能到管理員設定都講一輪，這篇先講清楚它是什麼、跟一般 Gemini 差在哪、以及怎麼開第一個筆記本。
 改名了，但東西沒變：NotebookLM 變成 Gemini Notebook
 2026 年 7 月，Google 把 NotebookLM 這個產品改名為 Gemini Notebook，功能與操作方式都沒有變動，只是名稱與品牌識別統一掛進 Gemini 家族。舊的 notebooklm.google.com 網址還是能打開，會自動導向新網址 notebook.google.com，帳號裡原本建立的筆記本也都保留著，不用重新搬移或匯出匯入。如果你之前用過 NotebookLM，這篇講的就是同一個工具，換個名字繼續用。
-想把這些做法帶進貴校的教師研習？
-鴻綸科技曾到高雄女子高級中學、聖功女中、樹人醫護管理專科學校、敏惠護理專科學校辦理教師研習，可依貴校教師程度與設備規劃課程。
-查看學校 AI 研習
-加 LINE 洽詢研習
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 跟一般 Gemini 聊天差在哪？在於「答案從哪裡來」
 一般在 Gemini 網站打字問問題，它是憑訓練資料回答，範圍很廣，什麼主題都能聊上幾句，但偶爾會講出聽起來很合理、實際上查無此事的內容，這就是俗稱的幻覺。Gemini Notebook 的設計反過來：只根據你自己上傳的來源回答，來源裡找不到的內容，它會直接說找不到，不會硬編一個答案出來，而且每一句回答旁邊都會標出處，點回去就能對照原文的哪一段。
 這個差異對學校特別重要。段考題庫要依課綱出題、專題報告要引用真正讀過的文獻、行政公文要根據會議記錄整理，這類「答案一定要查得到根據」的場合，靠的就是這個「先給文件、才回答」的機制，而不是讓 AI 憑印象作答。
@@ -7231,10 +7231,10 @@ Gemini Notebook 有 Google 帳號就能免費用，功能本身在免費版跟�
 三個層級：免費版、Education Plus、Teaching and Learning
 目前跟 Gemini Notebook 額度有關的是三個層級：任何 Google 帳號都能用的免費版、教育版付費方案 Education Plus，以及可以加購在 Fundamentals 之上的Teaching and Learning 加購項目。Education Plus 與 Teaching and Learning 在筆記本數量、每個筆記本的來源上限、資訊圖表、測驗卡、練習卡、語音摘要這幾類額度上，都比免費版高出不少。
 這裡刻意不列具體倍數或數字：Google 對這類額度調整得相當頻繁，貼上今天查到的數字，過陣子很可能就不準。實際額度請登入帳號查看畫面上顯示的當下數字，或洽詢授權夥伴確認最新方案內容。
-想把這些做法帶進貴校的教師研習？
-鴻綸科技曾到高雄女子高級中學、聖功女中、樹人醫護管理專科學校、敏惠護理專科學校辦理教師研習，可依貴校教師程度與設備規劃課程。
-查看學校 AI 研習
-加 LINE 洽詢研習
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 怎麼判斷免費版夠不夠用
 先看實際用途，不要先看價格：
 老師個人備課、偶爾整理文獻：多半免費版就夠，用量不大，不容易撞到額度上限。
@@ -7774,10 +7774,10 @@ Google Flow 6 步驟上手
 寫描述：一句話講清楚主體與動作，例如「火山爆發與地層變動的縮時畫面」。
 等待生成：通常一到三分鐘，品質越高、時長越長，等越久。
 下載使用：放進簡報或 Google Vids 當課堂素材。
-想把這些做法帶進貴校的教師研習？
-鴻綸科技曾到高雄女子高級中學、聖功女中、樹人醫護管理專科學校、敏惠護理專科學校辦理教師研習，可依貴校教師程度與設備規劃課程。
-查看學校 AI 研習
-加 LINE 洽詢研習
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 先確認能不能用：帳號跟方案
 Flow 的網址是 flow.google.com，要年滿 18 歲、用 Google 帳號登入。沒有訂閱的帳號每天有 50 點可以試用，訂閱 Google AI Plus、Pro 或 Ultra 每月會再加點數，台灣在官方開放名單內。學校教育版帳號：Google 管理員說明寫 Education Plus 含 Flow、每天 50 點，Workspace Updates 公告寫 AI Pro for Education 加購方案也可用；學前到高中預設關閉，要管理員開啟，Fundamentals 官方沒提。學校導入前，請先用測試帳號實際登入確認。免費額度、點數與台灣是否可用，整理在 Google Flow 是什麼？免費嗎、點數怎麼算。
 兩種生成方式：文字描述、或丟一張照片
@@ -7847,10 +7847,10 @@ Google Vids 怎麼用？瀏覽器打 vids.google.com，用學校或工作帳號�
 前六篇都是文字類的 Gemini 應用，接下來兩篇換成影片。Google Vids 處理的是「把講義變成教學影片」這件事：不用剪輯軟體、不用自己配音，打開瀏覽器就能做。
 打開 Google Vids
 瀏覽器打 vids.google.com，用學校或工作帳號登入，會看到「開始製作新影片」的入口與過去做過的影片清單。點下去可以選擇從空白開始，或是匯入既有的 Google 簡報當素材。
-想把這些做法帶進貴校的教師研習？
-鴻綸科技曾到高雄女子高級中學、聖功女中、樹人醫護管理專科學校、敏惠護理專科學校辦理教師研習，可依貴校教師程度與設備規劃課程。
-查看學校 AI 研習
-加 LINE 洽詢研習
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 最常見的用法：簡報變影片
 最直接的用法是把既有的 Google 簡報匯入，由 AI 依每一頁的內容生成旁白配音、加上轉場效果與背景音樂，產出一支簡報型教學影片。研習用的簡報、課堂講義都能用這個方式，快速轉成翻轉教學用的預習影片，不用重新錄影剪輯。也可以直接用文字腳本從空白開始，輸入想表達的內容，讓 AI 自動配上畫面。這些 AI 功能要學校的版本有開才看得到，見下方「額度與方案」。
 生成的旁白配音只是其中一個選項，Vids 也支援自己錄旁白或出鏡錄影，不是只能用 AI 語音。
@@ -9550,10 +9550,11 @@ Wordwall 是什麼：互動教學遊戲與學習單製作平台，選範本、�
 學校怎麼買：學校計畫另有人數優惠，依原廠當期公告為準，鴻綸科技是台灣代理，可協助挑版本與報價。
 一、三步驟做出一份教材
 選範本 → 填內容 → 一鍵換成其他遊戲版型。同一份教材內容不用重做，就能變成不同型式的互動活動，這是它比自己從頭設計課堂遊戲省時的地方。
-學校想評估數位學習軟體的授權？
-鴻綸科技代理 Thinglink、Edpuzzle、Kami 等數位學習軟體，可協助學校評估與採購。
-查看軟體授權與代理
-加 LINE 詢問軟體
+學校想採購 Wordwall？
+Wordwall 分三種版本，教育部選購名單有產品序號。鴻綸科技可協助確認適用版本並提供校園授權報價。
+看版本與產品序號
+索取報價
+加 LINE 詢問
 二、三種版本怎麼選
 版本內容
 基本版 Basic支援建立 3 個活動與使用 12 款標準範本，適合初次試用的老師
@@ -10408,53 +10409,37 @@ Adobe 大家都熟，但學校該申請教育授權還是商用授權、兩套�
 學校該申請 Adobe 教育授權還是商用授權？教育授權限符合資格的教育機構申請，通常有優惠價格，但使用對象與範圍有規範。要先確認學校的資格與實際使用情境，再判斷該申請哪一種。
 Creative Cloud 和 Document Cloud 各用在哪？Creative Cloud 涵蓋影像、影音、設計與網頁創作工具，適合美術、多媒體等創作課程；Document Cloud 提供 PDF 掃描、編輯、共用與電子簽署，用在行政文件數位化。
 申請教育授權要準備什麼？通常需要證明機構符合教育資格的相關文件，實際要求依 Adobe 當期政策而定。
-學校要怎麼買？鴻綸科技代理 Adobe 教育授權，會先確認適用的授權類型，再協助規劃並提供報價，需要報價可直接聯繫。
+學校要怎麼買？授權類型與購買方式依 Adobe 當期政策與學校使用情境而定，建議先確認學校適用教育授權還是商用授權。
 教育部選購名單產品序號：K12 教育版 1152-0270完整對照表 →
-Adobe 的產品線對學校來說主要分兩塊：Creative Cloud（影像、影音、設計與網頁創作工具）與Document Cloud（PDF 掃描、編輯、共用與電子簽署）。身為 Adobe 教育授權的代理，我們把學校最常問的幾件事整理成這篇。
+Adobe 的產品線對學校來說主要分兩塊：Creative Cloud（影像、影音、設計與網頁創作工具）與Document Cloud（PDF 掃描、編輯、共用與電子簽署）。這篇整理學校最常問的幾件事。
 1、教育授權跟商用授權，先確認資格
-教育授權與商用授權的適用對象與計價方式不同，教育授權限符合資格的教育機構申請，通常有優惠價格但使用對象與範圍有規範。我們會先確認學校的資格與實際使用情境，再協助判斷該申請哪一種授權，避免申請到不適用的方案，或錯過本來能拿到的優惠。
-學校想評估數位學習軟體的授權？
-鴻綸科技代理 Thinglink、Edpuzzle、Kami 等數位學習軟體，可協助學校評估與採購。
-查看軟體授權與代理
-加 LINE 詢問軟體
+教育授權與商用授權的適用對象與計價方式不同，教育授權限符合資格的教育機構申請，通常有優惠價格但使用對象與範圍有規範。申請前先確認學校的資格與實際使用情境，判斷該申請哪一種授權，避免申請到不適用的方案，或錯過本來能拿到的優惠。
 2、Creative Cloud 適合校園創作課程
 涵蓋影像、影音、設計與網頁創作工具，適合美術、多媒體、傳播相關科系的創作課程與學生社團作品產出，海報設計、影片剪輯、簡報視覺設計這類實作型課程都用得到。
 3、Document Cloud 是行政文件數位化的基礎
 提供 PDF 的掃描、編輯、共用與電子簽署功能，公文、表單、公告要轉成可編輯或可簽署的電子格式時會用到，是行政單位數位化流程裡常被忽略、但實際用得很頻繁的一塊。
 4、申請前該準備的事
-申請教育授權通常需要證明機構符合教育資格的相關文件，實際要求依 Adobe 當期政策而定。我們會協助確認貴校的申請資格與所需文件，不用自己先摸索一輪官方流程。
-鴻綸科技代理 Adobe 教育授權，想幫學校確認資格與報價？
-授權類型依使用情境（創作課程或行政文件數位化）而定，適用資格與報價方式整理在方案頁。
-看 Adobe 教育授權方案
+申請教育授權通常需要證明機構符合教育資格的相關文件，實際要求依 Adobe 當期政策而定。
 💡 這篇對其他承辦也有幫助嗎？
 歡迎複製下面這段文字，分享到貴校的行政群組：
 複製分享文字
 常見問題
 學校適合買 Adobe 教育授權還是商用授權？
-教育授權與商用授權的適用對象與計價方式不同，教育授權限符合資格的教育機構申請，通常有優惠價格但使用對象與範圍有規範。我們會先確認學校的資格與實際使用情境，再協助判斷該申請哪一種授權，避免申請到不適用的方案。
+教育授權與商用授權的適用對象與計價方式不同，教育授權限符合資格的教育機構申請，通常有優惠價格但使用對象與範圍有規範。申請前先確認學校的資格與實際使用情境，判斷該申請哪一種授權，避免申請到不適用的方案。
 Creative Cloud 適合用在哪些校園場景？
 Creative Cloud 涵蓋影像、影音、設計與網頁創作工具，適合校園創作課程（如美術、多媒體、傳播相關科系）與學生社團的作品產出，例如海報設計、影片剪輯、簡報視覺設計等實作型課程。
 Document Cloud 對學校行政有什麼用？
 Document Cloud 提供 PDF 的掃描、編輯、共用與電子簽署功能，是行政文件數位化的基礎，公文、表單、公告要轉成可編輯或可簽署的電子格式時會用到。
 申請教育授權需要準備什麼？
-通常需要證明機構符合教育資格的相關文件，實際要求依 Adobe 當期政策而定。我們會協助確認貴校的申請資格與所需文件，不用自己先摸索一輪官方流程。
+通常需要證明機構符合教育資格的相關文件，實際要求依 Adobe 當期政策而定。
 學校要怎麼買 Adobe 教育授權？
-鴻綸科技代理 Adobe 教育授權，會先確認學校適用教育授權還是商用授權，再協助規劃並提供報價，需要報價可直接與我們聯繫。
+授權類型與購買方式依 Adobe 當期政策與學校使用情境而定，建議先確認學校適用教育授權還是商用授權。
 作者：Steve Shen｜最後更新：2026 年 10 月 5 日（實際可申請的授權類型、資格與計價請以 Adobe 當期公告為準）
 下一篇：數位學習軟體怎麼選：六套常見工具的定位比較 →
 延伸閱讀
 數位學習軟體怎麼選：六套常見工具的定位比較 →
 網站架設要多少錢？ →
 數位學習軟體導入服務（完整方案說明） →
-學校正在評估這一類軟體？
-詢價前先確認這幾項，比較不會買錯授權：
-預計使用的教師與學生人數
-使用期間（一學期、一學年或多年）
-是否需要與 Google Classroom 或校園帳號整合
-預算範圍與採購方式（共同供應契約或自行採購）
-整理好後填寫詢問表單，鴻綸科技是 Google for Education Professional Development Partner，會依貴校現況回覆建議方案。
-聯絡我們
-加官方 LINE 詢問
 
 ---
 
@@ -14350,12 +14335,13 @@ Google AI Pro for Education 是什麼 →
 
 ---
 
-## Google Flow 無法登入或使用怎麼辦？年齡、地區、帳號與常見錯誤｜鴻綸科技
+## Google Flow 登入入口與無法登入怎麼辦？年齡、地區、帳號與常見錯誤｜鴻綸科技
 
 https://www.hunglun.com/knowledge/google-flow-cant-login
 
 教學資源 ／ Gemini 教育版與 Notebook ／ Google Flow 無法登入或使用
-Google Flow 無法登入或使用怎麼辦？年齡、地區、帳號與常見錯誤
+Google Flow 登入入口與無法登入怎麼辦？年齡、地區、帳號與常見錯誤
+登入入口：Google Flow 的網址是 flow.google.com，用 Google 帳號登入；登不進去時，往下看檢查清單。
 Flow 是 Google 的 AI 影片創作工具，老師常問兩件事：「為什麼我登不進去」「為什麼學生不能用」。官方說明頁把使用條件和常見錯誤列得很清楚，這篇整理成檢查清單，並把官方沒寫、我們無法確認的地方標出來。
 這篇適合：想用 Flow 做教學影片的老師，以及要回答「為什麼用不了」的資訊組。
 重點先看
@@ -14373,10 +14359,10 @@ Flow 是 Google 的 AI 影片創作工具，老師常問兩件事：「為什麼
 Google AI Plus、Pro、Ultra 訂閱者：享有完整的 Flow 體驗，每月有更多點數。
 Workspace 訂閱者：符合資格的方案無需額外付費即可使用，每天 50 點。清單包含 Business 與 Enterprise 各方案、舊版免費 G Suite，以及 Education Standard、Education Plus 和 Google AI Pro for Education。
 點數怎麼算，可以看我們的Flow 點數與台灣可用性一文。
-想把這些做法帶進貴校的教師研習？
-鴻綸科技曾到高雄女子高級中學、聖功女中、樹人醫護管理專科學校、敏惠護理專科學校辦理教師研習，可依貴校教師程度與設備規劃課程。
-查看學校 AI 研習
-加 LINE 洽詢研習
+學校想用 Google AI Pro for Education？
+金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+索取校園授權報價
+加 LINE 問授權
 二、學校帳號：官方有寫與沒寫的
 官方「符合資格的 Workspace 方案」清單裡，教育版只有 Education Standard、Education Plus、Google AI Pro for Education。清單沒有 Education Fundamentals，用 Fundamentals 帳號能不能用，這頁沒有說明，我們無法確認。
 Workspace 管理員說明頁寫明：預設情況下，Google Flow 對所有使用者是開啟的，管理員可以針對使用者、群組或組織單位調整。但如果是 Google Workspace for Education，中小學的教育機構預設是關閉的。
