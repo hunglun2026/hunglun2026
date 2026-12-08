@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.87（2026-12-08）
+
+查證後修正 v1.43.86 的詢問入口文案：移除查不到官方依據的「報價依授權人數、訂閱年限、Workspace 版本而不同」與「Wordwall 分三種版本」。官方教育部選購名單頁對 AI Pro for Education 只寫「參考售價：請與窗口聯繫」，Wordwall 產品序號 1152-0031 已對照官方頁確認，flow.google.com 實測可連到 Google Flow。
+
 ## v1.43.86（2026-12-08）
 
 轉化率與排名補強（依 GSC 近 3 個月資料）：Google AI Pro 相關 10 篇（Flow、Notebook、Vids、AI Pro 授權）的詢問入口由「教師研習」或通用授權文案，改成對應搜尋意圖的「索取校園授權報價」（連 `/services/ai-pro-quote`）；Wordwall 頁入口改成採購導向（版本與產品序號、索取報價）。`google-flow-cant-login` 標題與開頭改成先回答「登入入口」，因為「google flow 登入」排名 3.2 但點擊率只有 0.8%。

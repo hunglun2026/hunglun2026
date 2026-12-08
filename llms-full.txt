@@ -2551,7 +2551,7 @@ Google AI Pro for Education 是什麼？
 Google AI Pro for Education 是 Google Workspace for Education 的加購方案（add-on），學校必須先具備符合資格的 Workspace for Education 版本，才能購買並指派授權。依 Google 管理說明（2026 年 10 月），目前適用的版本是 Education Fundamentals 與 Education Plus。授權是一人一份，由管理員指派給要使用的帳號，所以可以只開給部分教職員，不必全校一起買。
 它的前身叫「Gemini Education」，2025 年 8 月更名為 Google AI Pro for Education。查資料時若看到舊名稱，多半是還沒更新的舊文章。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 Google AI Pro for Education 可以買給哪些人？哪些學生不能用？
@@ -2659,7 +2659,7 @@ Google AI Pro for Education 費用怎麼計算？
 按月計費（彈性方案）單價較高，可依月份調整人數先試辦一學期、人數還在變動的學校
 計費方式最後查證：2026 年 10 月 2 日，實際以 Google 官方當期公告與報價為準。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 Google AI Pro for Education 官方價格在哪裡看？台灣學校為什麼可能不同？
@@ -2753,7 +2753,7 @@ Google AI Pro for Education 和 Workspace for Education 是什麼關係？
 AI Pro 是附加方案，學校必須先有 Education Fundamentals 或 Education Plus，才能加購。Workspace 版本決定的是帳號、儲存空間、管理與資安功能，以及方案內含的 Gemini 範圍；AI Pro 決定的是進階模型、更高額度與 Workspace 各應用的完整 AI 整合。
 另外有一個加購項目叫 Teaching and Learning，可以加在 Fundamentals 上，補的是教學工具，和 AI Pro 不是同一件事。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 Education Fundamentals、Plus 和 AI Pro 有什麼差別？
@@ -3075,7 +3075,7 @@ Google Flow 是什麼？
 Flow 是 Google 的 AI 影片創作工具，在 flow.google.com 使用。你可以用文字描述生成一段影片，也可以上傳一張圖片讓它動起來。官方說明支援一百多種語言，包含繁體中文，不過建議提示用英文寫，結果會比較好。
 它跟 Google Vids 是兩個不同的東西：Vids 做的是有旁白、有轉場的簡報型影片，Flow 做的是一段有具體畫面的短片。差別在文章後面有整理。想看操作步驟的話，看 Google Flow 怎麼用。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 Google Flow 免費嗎？
@@ -3158,7 +3158,7 @@ Google Vids 是什麼？
 Vids 是 Google Workspace 內建的影片製作工具，在 vids.google.com 使用。最常見的用法是把手邊的 Google 簡報丟進去，變成有旁白、有轉場的影片，不用另外學剪輯軟體。操作步驟看 Google Vids 怎麼用。
 這篇要講的是另一件事：學校的帳號到底能用到多少 AI 功能。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 教育版帳號能用 Vids 的 AI 功能嗎？
@@ -6843,7 +6843,7 @@ Gemini Notebook 是什麼？跟 NotebookLM 是同一個東西嗎？是同一個�
 改名了，但東西沒變：NotebookLM 變成 Gemini Notebook
 2026 年 7 月，Google 把 NotebookLM 這個產品改名為 Gemini Notebook，功能與操作方式都沒有變動，只是名稱與品牌識別統一掛進 Gemini 家族。舊的 notebooklm.google.com 網址還是能打開，會自動導向新網址 notebook.google.com，帳號裡原本建立的筆記本也都保留著，不用重新搬移或匯出匯入。如果你之前用過 NotebookLM，這篇講的就是同一個工具，換個名字繼續用。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 跟一般 Gemini 聊天差在哪？在於「答案從哪裡來」
@@ -7232,7 +7232,7 @@ Gemini Notebook 有 Google 帳號就能免費用，功能本身在免費版跟�
 目前跟 Gemini Notebook 額度有關的是三個層級：任何 Google 帳號都能用的免費版、教育版付費方案 Education Plus，以及可以加購在 Fundamentals 之上的Teaching and Learning 加購項目。Education Plus 與 Teaching and Learning 在筆記本數量、每個筆記本的來源上限、資訊圖表、測驗卡、練習卡、語音摘要這幾類額度上，都比免費版高出不少。
 這裡刻意不列具體倍數或數字：Google 對這類額度調整得相當頻繁，貼上今天查到的數字，過陣子很可能就不準。實際額度請登入帳號查看畫面上顯示的當下數字，或洽詢授權夥伴確認最新方案內容。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 怎麼判斷免費版夠不夠用
@@ -7775,7 +7775,7 @@ Google Flow 6 步驟上手
 等待生成：通常一到三分鐘，品質越高、時長越長，等越久。
 下載使用：放進簡報或 Google Vids 當課堂素材。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 先確認能不能用：帳號跟方案
@@ -7848,7 +7848,7 @@ Google Vids 怎麼用？瀏覽器打 vids.google.com，用學校或工作帳號�
 打開 Google Vids
 瀏覽器打 vids.google.com，用學校或工作帳號登入，會看到「開始製作新影片」的入口與過去做過的影片清單。點下去可以選擇從空白開始，或是匯入既有的 Google 簡報當素材。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 最常見的用法：簡報變影片
@@ -9551,8 +9551,8 @@ Wordwall 是什麼：互動教學遊戲與學習單製作平台，選範本、�
 一、三步驟做出一份教材
 選範本 → 填內容 → 一鍵換成其他遊戲版型。同一份教材內容不用重做，就能變成不同型式的互動活動，這是它比自己從頭設計課堂遊戲省時的地方。
 學校想採購 Wordwall？
-Wordwall 分三種版本，教育部選購名單有產品序號。鴻綸科技可協助確認適用版本並提供校園授權報價。
-看版本與產品序號
+Wordwall 在教育部選購名單的產品序號是 1152-0031。需要校園授權報價，可以直接詢問鴻綸科技。
+看產品序號與說明
 索取報價
 加 LINE 詢問
 二、三種版本怎麼選
@@ -14360,7 +14360,7 @@ Google AI Plus、Pro、Ultra 訂閱者：享有完整的 Flow 體驗，每月有
 Workspace 訂閱者：符合資格的方案無需額外付費即可使用，每天 50 點。清單包含 Business 與 Enterprise 各方案、舊版免費 G Suite，以及 Education Standard、Education Plus 和 Google AI Pro for Education。
 點數怎麼算，可以看我們的Flow 點數與台灣可用性一文。
 學校想用 Google AI Pro for Education？
-金額會依授權人數、訂閱年限與現有 Workspace 版本而不同。填一張表，由鴻綸科技回覆校園授權報價試算。
+想評估校園授權，可以填一張表，由鴻綸科技回覆報價試算。
 索取校園授權報價
 加 LINE 問授權
 二、學校帳號：官方有寫與沒寫的
