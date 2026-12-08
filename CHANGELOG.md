@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.84（2026-12-08）
+
+Adobe 知識頁 `/knowledge/adobe-education` 移除頁尾詢問區塊，並把「代理、協助、報價」說明文字（meta 描述、重點條列、內文、FAQ 與結構化資料）改成中性寫法，只留授權介紹。
+
 ## v1.43.83（2026-12-08）
 
 Adobe 知識頁 `/knowledge/adobe-education` 移除兩個詢問區塊（文中「學校想評估數位學習軟體的授權？」與文末「看 Adobe 教育授權方案」），只留介紹內容。
