@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.88（2026-12-08）
+
+依搜尋需求調查（GSC 加 Google 台灣搜尋建議）補強：新文章 `/knowledge/google-workspace-pricing-taiwan`（Google Workspace 價格怎麼看，企業端購買意圖，數字逐項對官方定價頁與說明頁，官方沒有公布台幣價所以不寫台幣）。`gemini-lesson-planning` 標題補上「AI 備課」搜尋用語。出題與批改兩篇標題本來就含搜尋用語，不改。
+
 ## v1.43.87（2026-12-08）
 
 查證後修正 v1.43.86 的詢問入口文案：移除查不到官方依據的「報價依授權人數、訂閱年限、Workspace 版本而不同」與「Wordwall 分三種版本」。官方教育部選購名單頁對 AI Pro for Education 只寫「參考售價：請與窗口聯繫」，Wordwall 產品序號 1152-0031 已對照官方頁確認，flow.google.com 實測可連到 Google Flow。
