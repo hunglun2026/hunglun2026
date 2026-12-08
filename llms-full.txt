@@ -1854,6 +1854,8 @@ https://www.hunglun.com/insights
 最新消息
 Google 教育方案、AI 導入與校園數位政策的變動，加上近期很多學校遇到的帳號與信件問題，以及這些對台灣學校的實際意義。不轉述新聞，只寫學校真正需要知道的判讀與下一步。
 觀察文章列表
+Gemini 4 四個型號陸續出齊，Google 追上來了嗎？學校帳號現在能用哪一個Google 說 Gemini 4 成績追上來了。我們去看了獨立榜單，整理四個型號的定位、榜單排名，以及老師與學校帳號現在能用哪一個。
+2026/12/08
 Gemini Bots 傳聞：只有一則貼文，Google 沒公告有人在 X 貼文預告 Google 要推 Gemini Bots，目前查不到官方公告。功能、時間與教育版是否提供，全部無法確認。
 2026/11/27
 寄到 Gmail 被退信？學校網域補設 MX、SPF、DKIM 教學近期很多學校遇到：寄給 Gmail 收件人被退回、錯誤碼 550 5.7.40。多半是網域 DNS 設定跑掉，一步一步補好。
@@ -1887,6 +1889,70 @@ Gemini 圖片的浮水印可以關了：官方設定就能做到，但標註的�
 想更完整的實務指南？
 這裡寫的是當下的變動與判讀。系統性的操作方法與選型建議，收在教學資源。
 看教學資源
+
+---
+
+## Gemini 4 四個型號陸續出齊，Google 追上來了嗎？學校帳號現在能用哪一個｜鴻綸科技
+
+https://www.hunglun.com/insights/gemini-4-models-catching-up
+
+最新消息 ／ Gemini 4 型號追上來了嗎
+Gemini 4 四個型號陸續出齊，Google 追上來了嗎？學校帳號現在能用哪一個
+9 月底到 11 月中，Google 陸續發表 Gemini 4 的四個型號。Google 說成績追上來了，我們也去看了獨立榜單現在怎麼排。這篇把官方說的、榜單看到的、學校能用的分開寫。
+重點先看
+發生了什麼事？Google 在 9 月 30 日到 11 月 18 日之間，依序發表 Argon、Carbon、Hydrogen、Neon 四個 Gemini 4 型號，分成最強、日常快速、兩者之間三種定位。
+追上來了嗎？Google 發表時引用的榜單成績很漂亮。我們 12 月 8 日看 Artificial Analysis 榜單，Neon 排第 6、Carbon 排第 7，前面還有其他公司的模型。進步很快，要說領先，目前看不出來。
+老師能用哪一個？個人帳號沒訂閱可用自動與 Hydrogen，AI Pro 多一個 Neon，AI Ultra 才有 Carbon。學校帳號依 Workspace 授權而定，官方說明頁沒有列教育版各版本。
+學校要做什麼？不用為了新型號改研習或採購計畫。先看自己帳號的模型選單有哪些。
+作者：Steve Shen｜最後更新：2026 年 12 月 8 日
+四個型號怎麼分
+Google 在官方部落格陸續發表了四個型號，定位和開放對象各不相同：
+型號發表日Google 的定位官方列出的開放對象
+Argon9 月 30 日前沿模型，用在程式開發、企業知識工作與網路安全10 月 13 日起 Gemini App 開放給 Google AI Pro 與 Ultra 訂閱者
+Carbon10 月 28 日發表，11 月 10 日開放最強型號，強項是網路安全與長時間的代理工作開發者與企業的付費管道、AI Ultra 訂閱者的 Gemini App 與搜尋 AI 模式
+Hydrogen11 月 12 日日常快速執行，適合程式與代理工作流程開發者、企業版、Gemini App（免費使用者由自動選擇取得）、全球的 Google 搜尋
+Neon11 月 18 日介於 Carbon 與 Hydrogen 之間，兼顧深度與效率開發者、企業版 Gemini for business、AI Pro 與 Ultra 訂閱者的 Gemini App 模型選單
+Argon 的來龍去脈，我們 10 月寫過〈Gemini 4 Argon 可以用了嗎〉。
+Google 自己引用的成績
+三篇發表文章各引用了外部機構的榜單：
+Carbon（10 月 28 日）：官方寫它在剛更新的 Artificial Analysis 智慧指數 v5.0 排第 1，得分 59。
+Hydrogen（11 月 12 日）：在同一指數的預設高思考層級得分 51，高過上一代的 Argon（50）。
+Neon（11 月 18 日）：在最高思考層級（xhigh）得 61 分，總排名第 3；Vals Index 排第 2（70.9%）；Arena 新推出的 Agent Arena Index 排第 2（1336 分）；Artificial Analysis 編碼代理指數排第 1（58.6）。
+這些榜單是外部機構的，但文章裡放哪幾項、拿誰比，由 Google 決定。Carbon 的第 1 和 Neon 的第 3 發表時間不同，思考層級也不同，兩個數字不要直接比大小。
+我們 12 月 8 日去看了榜單
+我們打開 Artificial Analysis 的智慧指數榜單，看到 Neon（最高思考層級）62 分排第 6，Carbon（高思考層級）60 分排第 7，前五名都是其他公司的模型。
+Google 在 11 月 18 日寫 Neon 排第 3，到 12 月 8 日我們看到第 6。原因我們無法確認，可能是榜單更新，也可能是有新模型加入。頁面沒有標示指數版本與更新日期，榜單天天在動，這裡只記我們 12 月 8 日看到的樣子，你點進去看到的可能不一樣。
+追上來了嗎
+進步是真的。不到兩個月出了四個型號，Google 還說快速型號 Hydrogen 的分數已經高過上一代旗艦。但在這張榜單上，Neon 排第 6，要說 Google 已經領先，我們看不出來。
+榜單測的是推理、程式與代理任務，沒有測中文備課、出題、改寫教材這些老師每天做的事。分數高低，跟你實際用起來的感覺不一定同方向。
+老師與學校帳號現在能用哪一個
+Gemini 說明中心「關於 Gemini 模型」頁（12 月 8 日查閱）這樣列個人帳號可用的模型：
+個人帳號的方案可用的模型
+沒有訂閱自動、Hydrogen
+Google AI Plus自動、Hydrogen
+Google AI Pro自動、Hydrogen、Neon
+Google AI UltraHydrogen、Neon、Carbon
+這頁列的模型是 Hydrogen、Neon、Carbon 與自動，沒有 Argon。
+學校帳號看同一頁的另一句：如果你是透過工作或學校帳號使用 Gemini，可用的模型與功能依你的 Workspace 授權而定。但這頁沒有列教育版各版本能用哪些，也沒有標示更新日期。Neon 的發表文章列出的管道有企業版 Gemini for business，沒有提到教育版。學校帳號什麼時候會有 Neon 或 Carbon，目前無法確認。
+老師如果想知道教育版的狀況，可以看我們整理的〈Gemini 4 Argon 老師能用嗎〉；管理員可以對照Gemini 管理員設定，並留意 Workspace 更新公告。
+我們的建議
+不用為新型號改研習或採購計畫。教育版沒有日期，排進計畫可能落空。
+先看自己帳號的模型選單。打開 Gemini，看選單有哪些，用「自動」就好，不用每個都試。
+想自費升級 AI Pro 試 Neon，先拿平常的備課、出題各跑一次比較。榜單沒有測這類工作。
+看到「追上來」「超越」這類標題，先找是誰引用、哪個榜單、哪一天。同一個榜單，兩週後排名可能就不同。
+資料來源（2026 年 12 月 8 日查閱）：Google：Gemini 4 Carbon、Gemini 4 Carbon 開放、Gemini 4 Hydrogen、Gemini 4 Neon、Gemini 更新日誌、Gemini 說明：關於 Gemini 模型、Artificial Analysis 智慧指數榜單（榜單內容會隨時變動）。
+想知道學校帳號現在能用哪些 Gemini 功能？
+我們是 Google for Education 專業發展夥伴，可以協助盤點各年段的 Gemini 與 Classroom 設定，新型號開放時才知道怎麼對照。
+看校園研習服務
+常見問題
+Gemini 4 有哪幾個型號？
+Google 官方發表四個：Argon（9 月 30 日）、Carbon（10 月 28 日發表，11 月 10 日開放）、Hydrogen（11 月 12 日）、Neon（11 月 18 日）。Carbon 定位為最強，Hydrogen 是日常快速執行，Neon 介於兩者之間。
+Google 的 Gemini 追上其他公司了嗎？
+要看用哪張榜單、哪一天。Google 在 11 月 18 日的發表文章寫 Neon 在 Artificial Analysis 智慧指數排第 3，我們 12 月 8 日看同一個榜單，Neon 排第 6、Carbon 排第 7，前面還有其他公司的模型。進步很快，要說領先，目前看不出來。
+沒有訂閱的使用者能用哪個型號？
+依 Gemini 說明中心「關於 Gemini 模型」頁（12 月 8 日查閱），沒有訂閱方案的個人帳號可用自動與 Hydrogen。Google AI Plus 同樣是自動與 Hydrogen，AI Pro 多一個 Neon，AI Ultra 才有 Carbon。
+學校的 Google 帳號能用 Neon 或 Carbon 嗎？
+無法確認。官方說明頁只寫工作或學校帳號可用的模型依 Workspace 授權而定，沒有列教育版各版本，也沒有日期。Neon 的發表文章列出的管道有企業版 Gemini for business，沒有提到教育版。
 
 ---
 

@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.90（2026-12-08）
+
+最新消息新增〈Gemini 4 四個型號陸續出齊，Google 追上來了嗎？學校帳號現在能用哪一個〉。內容逐項對 Google 官方部落格（Carbon、Carbon 開放、Hydrogen、Neon 發表文）、Gemini 更新日誌與「關於 Gemini 模型」說明頁；Google 引用的榜單成績標明是官方說法，並附我們 12/08 實際看到的 Artificial Analysis 榜單（Neon 第 6、Carbon 第 7，與 Google 發表時寫的第 3 不同，原因標明無法確認）。學校帳號可用哪些型號官方未列，寫「無法確認」。文字依去 AI 味中文版流程體檢。
+
 ## v1.43.89（2026-12-08）
 
 新文章 `/knowledge/school-chromebook-procurement-method`（學校採購 Chromebook 要走哪種方式，行政端採購意圖）。條文取自全國法規資料庫（採購法第 3、14、47、49、93 條），金額取自工程會 111/12/23 令（公告金額 150 萬、中央機關小額採購 15 萬以下），修法進度標明是 2026/07/03 新聞報導、當時未施行。站上共同供應契約頁沒有 Chromebook 品項，文章不判斷型號是否在契約內。`knowledge/procurement` 補一條連過去。
