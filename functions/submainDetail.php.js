@@ -28,7 +28,7 @@ const MAP = {
   "89": "/services/chromebook",        // ASUS Chromebook C214
   "90": "/services/chromebook",        // ASUS Chromebook C202XA
   "99": "/software#kami",              // Kami 數位課程互動編輯平臺
-  "100": "/software#adobe",            // Adobe
+  "100": "/software",                  // Adobe（暫停對外，導向軟體總覽）
   "101": "/services/google-ai-pro",    // Google AI Pro for Education
   "104": "/software#padlet",           // Padlet
   "105": "/software#wordwall",         // Wordwall

@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.82（2026-12-08）
+
+Adobe 暫時下架（老闆指示）：網站上所有入口拿掉，知識頁 `/knowledge/adobe-education` 內容與網址維持不變，仍在 sitemap，Google 搜尋找得到。移除的入口：軟體頁 Adobe 區塊與 logo、教育部選購名單一列、知識總覽與分類頁列表、站內搜尋、聯絡表單下拉、服務頁與軟體採購頁的簡介文字、台銀共同供應契約的 Adobe 品項（繪圖軟體 43 項改 37 項，價格上限 NT$2,254,793；行政管理軟體 35 項改 31 項）。站內搜尋排除清單在 `sitemap/gen-search-index.py` 的 `HIDDEN_FROM_SITE_SEARCH`，知識列表入口在 `sitemap/knowledge-data.json` 的 hrefs。恢復上架時兩處加回，並從 git 歷史還原契約品項列。
+
 ## v1.43.81（2026-12-04）
 
 `/services/ceu` 的「CEU 管理功能」表移除「印表機設定」一列，下載型錄 PDF 同步移除（由未加印原始檔切掉該列再重新加浮水印，腳本 `sitemap/remove-pdf-row.py`），PDF 連結升為 ?v=3，llms-full 重新產生。

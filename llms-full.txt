@@ -439,7 +439,7 @@ AI 應用與客製工具開發
 教學軟硬體與設備採購
 課堂上真的會用到的軟體與載具，以及走共同供應契約的設備採購。
 代理數位學習軟體：校園授權採購
-鴻綸科技代理 Thinglink、Edpuzzle、Kami、Padlet、Wordwall、Kahoot!、Adobe 等教學軟體，提供校園授權報價、採購文件與教師培訓。
+鴻綸科技代理 Thinglink、Edpuzzle、Kami、Padlet、Wordwall、Kahoot! 等教學軟體，提供校園授權報價、採購文件與教師培訓。
 了解更多 →
 Chromebook 與智慧教室建置
 ASUS Chromebook 採購、載具管理授權（CEU）、智慧教室與校園網路規劃建置。
@@ -1017,7 +1017,7 @@ https://www.hunglun.com/software
 
 首頁 ／ 數位學習軟體導入
 數位學習軟體導入
-Thinglink、Edpuzzle、Kami、Padlet、Wordwall、Kahoot!、Adobe、Photontree VR 眼鏡等教學工具的採購導入與教師培訓。依教學情境協助挑選合適的組合，並提供教師應用培訓與校園授權規劃。
+Thinglink、Edpuzzle、Kami、Padlet、Wordwall、Kahoot!、Photontree VR 眼鏡等教學工具的採購導入與教師培訓。依教學情境協助挑選合適的組合，並提供教師應用培訓與校園授權規劃。
 最後更新：2026 年 10 月
 導入服務內容
 需求盤點與選型建議：依課程型態、年段與班級規模，評估哪幾套工具真的用得到，避免買了整包卻只用其中一項。
@@ -1082,12 +1082,6 @@ AI 一鍵生成講義：利用 AI Kahoot! Generator 快速產出內容，大幅�
 完美同步主流簡報：支援匯入並同步 Microsoft 與 Google Slides，教學流程不中斷。
 多樣化趣味互動工具：內建文字雲（Word clouds）與投票（Polls），創造多樣化的課堂參與模式。
 800 人容量：即時遊戲與指派作業都支援最多 800 位參與者，適合各類規模的班級課堂。
-Adobe
-Adobe 教育授權：Creative Cloud 與 Document Cloud 校園方案 →
-教育部選購名單產品序號：K12 教育版 1152-0270
-Creative Cloud：影像、影音、設計與網頁創作工具，校園創作課程與社團作品產出都用得到。
-Document Cloud：PDF 的掃描、編輯、共用與電子簽署，行政文件數位化的基礎。
-教育授權與商用授權的適用對象與計價方式不同，我們會先確認學校適用哪一種再報價。
 Photontree VR 眼鏡
 Photontree VR 眼鏡是什麼？跟一般 VR 裝置差在哪 →
 台灣設計、台灣製造，是原廠表示已通過 Google 認證的 VR 眼鏡。
@@ -1110,7 +1104,6 @@ ThingLink VR教學編輯平臺1152-0097
 Padlet1152-0289
 Wordwall1152-0031
 Kahoot EDU Standard 教師版1152-0300
-Adobe 數位創作與影音設計整合應用軟體 K12 教育版1152-0270
 依教育部「校園數位內容與教學軟體」選購名單整理，最後核對：2026 年 10 月 5 日。名單可能續期或異動，請以 教育部校園數位內容與教學軟體網站 當期公告為準。
 合作夥伴官方網站
 Google for Education
@@ -1121,7 +1114,7 @@ Kami
 Photontree
 常見問題
 鴻綸科技是這些軟體的正式代理商嗎？學校可以直接跟你們採購嗎？
-是的，鴻綸科技是 Thinglink、Edpuzzle、Kami、Padlet 校園版、Wordwall、Kahoot! EDU、Adobe、Photontree 這些軟體在台灣的代理／經銷夥伴，學校與機關可以直接向我們洽詢校園授權報價、簽約與後續維護，不需要另外找原廠或其他通路。
+是的，鴻綸科技是 Thinglink、Edpuzzle、Kami、Padlet 校園版、Wordwall、Kahoot! EDU、Photontree 這些軟體在台灣的代理／經銷夥伴，學校與機關可以直接向我們洽詢校園授權報價、簽約與後續維護，不需要另外找原廠或其他通路。
 這些軟體一定要整包買嗎？
 不用。我們會依教學情境協助挑選合適的組合：例如要做環景教材的學校適合 Thinglink，重點在影片互動的可以看 Edpuzzle，需要在 PDF 上共同標註的看 Kami。先講清楚老師想在課堂上做到什麼，再決定要哪幾套，比整包買下來實際。
 買了軟體，老師不會用怎麼辦？
@@ -1388,7 +1381,7 @@ Google Classroom 是什麼？新手入門
 數位學習軟體怎麼選
 Google 表單怎麼做報名表：限制每人一次、自動關閉與回覆上限
 網站架設攻略
-看全部 20 篇 →
+看全部 19 篇 →
 設備選型與採購
 適合：要做設備或 AI 軟體採購的承辦人。
 Chromebook 選購指南
@@ -1412,7 +1405,7 @@ Google 與 AI 導入Google AI Pro for Education 是什麼？學校方案與功�
 Gemini 教育版與 Notebook孩子用 Gemini：學校帳號與 Family Link 新家長帳號與學校帳號誰能管 Gemini，官方的年齡規定與額外保護，以及官方說法不一致的地方。2026/12/02
 全部文章 127
 依主題分段，顏色對應上面的主題卡片。
-Google 與 AI 導入 43Gemini 教育版與 Notebook 32Google Classroom 18數位學習軟體與網站 20設備選型與採購 8資安與個資法遵 6
+Google 與 AI 導入 43Gemini 教育版與 Notebook 32Google Classroom 18數位學習軟體與網站 19設備選型與採購 8資安與個資法遵 6
 Google 與 AI 導入 43
 Google 帳號與管理 13
 Google for Education 指南Google for Education、Workspace 基礎版/進階版差異。2026/08/04
@@ -1519,8 +1512,8 @@ Google Meet 分享簡報：畫面、聲音與檔案連結 新分頁、視窗、�
 Classroom 登入與學生常見操作 新登入、課程代碼、退出課程、改名字、登出的步驟，以及代碼無效、找不到退出鈕的原因。2026/11/24
 Classroom 學生群組 新分組派作業的步驟，加上授權限制、人數上限與學生看不到什麼。2026/12/02
 Google Meet 靜音學生 新單獨靜音、全部靜音、鎖定麥克風的步驟，加上教育版誰有權限、為什麼不能替學生解除靜音。2026/12/02
-數位學習軟體與網站 20
-數位學習軟體 10
+數位學習軟體與網站 19
+數位學習軟體 9
 數位學習軟體怎麼選Edpuzzle、Thinglink、Kami、Padlet、Wordwall、Kahoot! 定位與適用情境。2026/08/05
 Edpuzzle 是什麼把影片變成看得到學生進度的課程：Classroom 串接、AI 出題與免費版限制。2026/08/27
 ThingLink 是什麼360 度互動教材怎麼做：五種教材類型、3D 掃描、無障礙支援與校園授權。2026/08/27
@@ -1529,7 +1522,6 @@ Padlet 校園版是什麼跟免費版差在哪：無限看板、LMS 整合、SSO
 Wordwall 是什麼基本／標準／專業三種版本怎麼選、34 款範本種類。2026/08/30
 Kahoot! EDU Standard 是什麼AI 一鍵生成講義、同步簡報、800 位學生同時參與。2026/08/30
 Canva 教育版怎麼申請老師資格、學校信箱或上傳文件兩種驗證、48 小時審核與申請失敗的處理。2026/11/02
-Adobe 教育授權Creative Cloud 與 Document Cloud 校園方案怎麼選。2026/08/30
 Photontree VR 眼鏡是什麼跟一般 VR 裝置差在哪：台灣製造、Google 官方認證。2026/08/30
 Google 表單、日曆與協作平台 4
 Google 表單怎麼做報名表：限制每人一次、自動關閉與回覆上限建立與發布步驟、僅限回覆 1 次、截止日與回覆數上限，以及 2026 年 9 月起的新限制。2026/11/16
@@ -1578,7 +1570,7 @@ Google 與 AI 導入
 Google 與 AI 導入 43
 Gemini 教育版與 Notebook 32
 Google Classroom 18
-數位學習軟體與網站 20
+數位學習軟體與網站 19
 設備選型與採購 8
 資安與個資法遵 6
 Google 帳號與管理 13Google AI Pro for Education 方案 6AI 教學與備課 12行政自動化與教師研習 7Google 與 AI 認證 5
@@ -1652,7 +1644,7 @@ Gemini 教育版怎麼開通與使用，以及 Gemini Notebook 的完整教學�
 Google 與 AI 導入 43
 Gemini 教育版與 Notebook 32
 Google Classroom 18
-數位學習軟體與網站 20
+數位學習軟體與網站 19
 設備選型與採購 8
 資安與個資法遵 6
 Gemini 系列教學 10Gemini Notebook 系列教學 12單篇主題與疑難排解 10
@@ -1714,7 +1706,7 @@ Google Classroom 教學
 Google 與 AI 導入 43
 Gemini 教育版與 Notebook 32
 Google Classroom 18
-數位學習軟體與網站 20
+數位學習軟體與網站 19
 設備選型與採購 8
 資安與個資法遵 6
 Classroom 系列教學 10單篇主題與疑難排解 8
@@ -1751,17 +1743,17 @@ https://www.hunglun.com/knowledge/topic/web
 
 首頁 ／ 教學資源 ／ 數位學習軟體與網站工具
 數位學習軟體與網站工具
-校園常用的數位學習軟體怎麼選，以及網站與系統相關的實務知識。共 20 篇，每篇都是獨立網址，方便查找與分享。
+校園常用的數位學習軟體怎麼選，以及網站與系統相關的實務知識。共 19 篇，每篇都是獨立網址，方便查找與分享。
 適合：要挑課堂工具、做表單或網站的老師與行政。
 全部 127
 Google 與 AI 導入 43
 Gemini 教育版與 Notebook 32
 Google Classroom 18
-數位學習軟體與網站 20
+數位學習軟體與網站 19
 設備選型與採購 8
 資安與個資法遵 6
-數位學習軟體 10Google 表單、日曆與協作平台 4網站、系統與資料應用 6
-數位學習軟體 10
+數位學習軟體 9Google 表單、日曆與協作平台 4網站、系統與資料應用 6
+數位學習軟體 9
 Kahoot、Padlet、Wordwall、Canva 等校園軟體的定位、版本與怎麼選。
 數位學習軟體怎麼選Edpuzzle、Thinglink、Kami、Padlet、Wordwall、Kahoot! 定位與適用情境。2026/08/05
 Edpuzzle 是什麼把影片變成看得到學生進度的課程：Classroom 串接、AI 出題與免費版限制。2026/08/27
@@ -1771,7 +1763,6 @@ Padlet 校園版是什麼跟免費版差在哪：無限看板、LMS 整合、SSO
 Wordwall 是什麼基本／標準／專業三種版本怎麼選、34 款範本種類。2026/08/30
 Kahoot! EDU Standard 是什麼AI 一鍵生成講義、同步簡報、800 位學生同時參與。2026/08/30
 Canva 教育版怎麼申請老師資格、學校信箱或上傳文件兩種驗證、48 小時審核與申請失敗的處理。2026/11/02
-Adobe 教育授權Creative Cloud 與 Document Cloud 校園方案怎麼選。2026/08/30
 Photontree VR 眼鏡是什麼跟一般 VR 裝置差在哪：台灣製造、Google 官方認證。2026/08/30
 Google 表單、日曆與協作平台 4
 報名表、預約時段與班級網站的設定。
@@ -1804,7 +1795,7 @@ Chromebook、電腦與校園設備怎麼選、怎麼走採購流程。共 8 篇�
 Google 與 AI 導入 43
 Gemini 教育版與 Notebook 32
 Google Classroom 18
-數位學習軟體與網站 20
+數位學習軟體與網站 19
 設備選型與採購 8
 資安與個資法遵 6
 設備選型 4採購流程與計畫 4
@@ -1837,7 +1828,7 @@ https://www.hunglun.com/knowledge/topic/compliance
 Google 與 AI 導入 43
 Gemini 教育版與 Notebook 32
 Google Classroom 18
-數位學習軟體與網站 20
+數位學習軟體與網站 19
 設備選型與採購 8
 資安與個資法遵 6
 校園資安事件通報與處理流程發現後第一小時該做的五件事、誰要通報給誰、應變小組怎麼組。2026/09/03
@@ -4627,7 +4618,6 @@ Padlet
 Kahoot
 Wordwall
 ThingLink
-Adobe
 Canva
 其他數位學習軟體
 台銀共同供應契約採購
@@ -12023,9 +12013,9 @@ https://www.hunglun.com/services/procurement/software
 教育版資格：適用對象與可安裝範圍有規定，請購前先確認單位屬性符合。
 軟體類別
 電腦軟體依用途再分成下列類別，點進去可以看該類別的完整契約品項與單價。
-43 項
+37 項
 繪圖軟體
-Adobe、Autodesk 等設計與工程繪圖軟體授權，含教育版與電腦教室整批授權。
+Autodesk 等設計與工程繪圖軟體授權，含教育版與電腦教室整批授權。
 看品項與單價 →
 37 項
 虛擬軟體
@@ -12075,7 +12065,7 @@ Microsoft 各項產品授權，含 Dynamics 365 與伺服器端授權。
 資料庫暨備份工具
 資料庫授權與備份、還原、災難復原軟體。
 看品項與單價 →
-35 項
+31 項
 行政管理軟體工具
 PDF、文書處理與行政流程相關的軟體授權。
 看品項與單價 →
@@ -12101,7 +12091,7 @@ https://www.hunglun.com/services/procurement/software/sw-cad
 
 教育解決方案 ／ 標案設備採購 ／ 電腦軟體 ／ 繪圖軟體
 繪圖軟體
-Adobe、Autodesk 等設計與工程繪圖軟體授權，含教育版與電腦教室整批授權。
+Autodesk 等設計與工程繪圖軟體授權，含教育版與電腦教室整批授權。
 設計、工程與影音課程用的繪圖軟體授權。教育版與商用版的適用對象、可安裝範圍都不同，電腦教室整批授權與個人授權的計價方式也不一樣，請購前先確認單位屬性與實際使用人數。
 適合這樣用
 製圖與設計課程：機械、建築與室內設計課程的主力工具。
@@ -12112,19 +12102,13 @@ Adobe、Autodesk 等設計與工程繪圖軟體授權，含教育版與電腦教
 單機還是網路授權：電腦教室通常用網路授權較划算，但要有授權伺服器。
 硬體相容認證：專業繪圖軟體對顯示卡有認證清單，搭配採購前先對照。
 契約品項與單價
-共 43 筆，可用關鍵字或金額範圍篩選。
+共 37 筆，可用關鍵字或金額範圍篩選。
 關鍵字
 金額
 ~
 清除條件
-顯示 43 / 43 筆
+顯示 37 / 37 筆
 項次品項名稱單位決標單價產地
-13Adobe Creative Cloud 一年國中/高中職 K12授權版(100台電腦教室授權)套150,819美國
-14Adobe Creative Cloud 一年國中/高中職 K12授權版學生版-10000人(學區型)套3,384,226美國
-15Adobe Creative Cloud 一年國中/高中職 K12授權版學生版-2500人(學區型)套1,269,060美國
-16Adobe Creative Cloud 一年國中/高中職 K12授權版學生版-5000人(學區型)套4,112,336美國
-17Adobe Creative Cloud 一年大專院校授權版(50台電腦教室授權)套544,985美國
-18Adobe Creative Cloud 三年國中/高中職 K12授權版(100台電腦教室授權)套406,087美國
 19Creative Cloud for enterprise All Apps政府版 不連網企業包一年訂閱 10人套454,995美國
 20Creative Cloud for enterprise All Apps政府版 不連網企業包一年訂閱 50人套2,254,793美國
 21Illustrator for enterprise 不連網企業包 一年訂閱 5人套129,414美國
@@ -13324,17 +13308,13 @@ PDF、文書處理與行政流程相關的軟體授權。
 資料匯得出來嗎：將來換系統時能不能把資料完整帶走，簽約前就要問清楚。
 授權按人數還是模組：兩種算法在人數變動時的差異很大，先估三年而不是一年。
 契約品項與單價
-共 35 筆，可用關鍵字或金額範圍篩選。
+共 31 筆，可用關鍵字或金額範圍篩選。
 關鍵字
 金額
 ~
 清除條件
-顯示 35 / 35 筆
+顯示 31 / 31 筆
 項次品項名稱決標單價最低量最高量
-1Adobe Acrobat Pro (10人, 1年)202,214110
-2Adobe Acrobat Pro (50人, 1年)581,304110
-3Adobe Acrobat Pro (10人, 3年)606,663110
-4Adobe Acrobat Pro (50人, 3年)1,743,953110
 5Cisco Intersight (管理5台UCS)81,780110
 6Cisco Catalyst Center 網管 (10U)5,813,23816
 7Cisco Catalyst Center 網管 (1U)695,200110
