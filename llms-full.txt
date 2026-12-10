@@ -966,6 +966,8 @@ https://www.hunglun.com/tools/training
 用最簡單的應用程式，了解 Vibe Coding 的邏輯
 歷次研習講義
 點日期或研習名稱就能開啟當場講義：新的在最上面。
+2026/12/11
+長榮大學 AI 研習
 2026/12/01
 國立新營高級中學 AI 研習
 2026/11/21
@@ -1854,6 +1856,8 @@ https://www.hunglun.com/insights
 最新消息
 Google 教育方案、AI 導入與校園數位政策的變動，加上近期很多學校遇到的帳號與信件問題，以及這些對台灣學校的實際意義。不轉述新聞，只寫學校真正需要知道的判讀與下一步。
 觀察文章列表
+Nano Banana 3 新增圖層與透明背景，學校帳號能用嗎Google 12 月 8 日發表新的生圖修圖模型。整理新功能、官方列出的開放對象，以及學校帳號哪些官方沒寫。
+2026/12/10
 Gemini 4 四個型號陸續出齊，Google 追上來了嗎？學校帳號現在能用哪一個Google 說 Gemini 4 成績追上來了。我們去看了獨立榜單，整理四個型號的定位、榜單排名，以及老師與學校帳號現在能用哪一個。
 2026/12/08
 Gemini Bots 傳聞：只有一則貼文，Google 沒公告有人在 X 貼文預告 Google 要推 Gemini Bots，目前查不到官方公告。功能、時間與教育版是否提供，全部無法確認。
@@ -1889,6 +1893,64 @@ Gemini 圖片的浮水印可以關了：官方設定就能做到，但標註的�
 想更完整的實務指南？
 這裡寫的是當下的變動與判讀。系統性的操作方法與選型建議，收在教學資源。
 看教學資源
+
+---
+
+## Nano Banana 3 新增圖層與透明背景，學校帳號能用嗎｜鴻綸科技
+
+https://www.hunglun.com/insights/nano-banana-3-gemini
+
+最新消息 ／ Nano Banana 3 新功能
+Nano Banana 3 新增圖層與透明背景，學校帳號能用嗎
+Google 在 12 月 8 日發表 Nano Banana 3，這次主打改圖：指定畫面裡的某個東西只改那一塊，文字、背景、物件分成圖層，還能直接做透明背景。老師最想問的是學校帳號能不能用，官方沒有直接寫，下面把有寫的和沒寫的分開。
+重點先看
+發生了什麼事？Google 12 月 8 日起在 Gemini app、Google 搜尋、Gemini Notebook 推出 Nano Banana 3，新增指定物件修改、圖層、色碼與字型控制、透明背景。
+誰能用？Gemini app 官方寫 18 歲以上的使用者都能用，額度依訂閱方案不同。Google AI Pro for Education 訂閱者，官方另外列了 Google Pics 與 Docs、Slides、Drive。
+學校帳號呢？Education Fundamentals、Standard、Plus 能不能用，發表文章沒有寫，無法確認。
+現在要做什麼？打開 Gemini 看有沒有出現，拿一張平常用的教具圖，試改單一物件與輸出透明背景。
+作者：Steve Shen｜最後更新：2026 年 12 月 10 日
+這次改了什麼
+左邊是 Google 發表文章列的功能，右邊是我們的看法，看法是我們的判斷，不是官方說法。
+功能Google 怎麼寫我們的看法
+指定物件修改用點選、塗抹或打字，指定畫面裡的某個物件，只改那一塊教具圖只想換掉其中一樣東西時，不用整張重生
+圖層背景、物件、文字分開成圖層文字寫錯可以單獨改，不必重新生圖
+色碼與字型可以指定十六進位色碼與字型要配合學校或班級用色時有用
+透明背景直接產生透明背景的圖，也能輸出可編輯文字的 SVG做貼紙、簡報素材會省掉去背
+解析度原生輸出 1K 與 2K，可放大到 4K 或 8K要印成海報才需要放大，投影用 2K 就夠
+自訂風格（Gemini app）上傳參考圖建立風格，之後在提示裡用 @ 叫出來整學期的教材想維持同一個畫風，這項最實用
+另外 Google 寫多輪修改時角色與產品的長相更一致、圖裡的文字更清楚。這幾項沒有數據，怎麼比較要自己試。
+誰現在用得到
+依 Google 官方部落格與 Google Cloud 的發表文章：
+對象官方寫的
+一般使用者Gemini app、Google 搜尋、Gemini Notebook。Gemini app 那篇寫 18 歲以上的使用者都能用，額度依訂閱方案不同，一次最多生成 4 張，AI Pro 與 Ultra 訂閱者最多 10 張
+Google AI Pro、Ultra、AI Pro for Education 訂閱者另外可以在 Google Pics 與 Docs、Slides、Drive 試用
+Workspace Business 與 Enterprise「select」訂閱方案才有，逐步推出，Google Ads 也有
+Flow 的創作者最多 14 張參考圖，新增八項 Flow 工具（含圖層分解、向量 SVG 擷取、文字編輯）。新的圖片編輯器與這些工具只在網頁版
+開發者與企業Gemini for business 的 API 12 月 9 日起正式提供，1K 的圖每張 0.034 美元，與 Nano Banana 2.1 同價
+學校帳號：官方有寫的與沒寫的
+有寫的只有一句：Google AI Pro for Education 訂閱者，可以在 Google Pics 與 Docs、Slides、Drive 試用。這是學校另外加購的方案，對象是有買授權的教師。
+沒寫的有三件。Education Fundamentals、Standard、Plus 帳號能不能用，發表文章沒提。學前到高中的學生帳號，也沒提。Gemini app 那篇寫 18 歲以上，未滿 18 歲的學生帳號能不能用，無法確認。管理員後台有沒有對應的開關，我們讀到的兩篇發表文章都沒有說。
+Google Pics 在 Docs 和 Slides 預設是開的，我們 9 月寫過〈Google Pics 上線〉。這次新模型會不會一起進去，也要等實際看到。管理員可以對照Gemini 管理員設定。
+浮水印與內容憑證
+官方寫每張用 Nano Banana 3 生成或編輯的圖，都帶看不見的 SynthID 浮水印與 C2PA 內容憑證，可以查圖的來源和編輯紀錄。老師把生成圖放進教材，來源能被追查。圖片匯出成簡報或列印之後憑證還在不在，我們沒有測，無法確認。
+我們的建議
+先看自己帳號有沒有出現。官方寫的是逐步推出，每個帳號拿到的時間不同，不用急著買新方案。
+拿一張平常用的教具圖試三件事。只改其中一個物件、指定一個色碼、輸出透明背景。這三項是這次真正新的。
+只要生一張插圖，舊型號就夠。需要貼紙、簡報素材、可改文字的版面，才用得到圖層與透明背景。
+學生帳號先別排進課程。年齡限制與教育版對象都沒寫清楚，排進去可能落空。
+資料來源（2026 年 12 月 10 日查閱）：Google：Nano Banana 3、Gemini app 的 Nano Banana 3、Google Flow 的 Nano Banana 3、Google Cloud：Announcing Nano Banana 3。Google 官方部落格標示 12 月 8 日，Google Cloud 文章標示 12 月 9 日。
+想知道學校帳號現在能用哪些 Gemini 功能？
+我們是 Google for Education 專業發展夥伴，可以協助盤點各年段的 Gemini 與 Classroom 設定，新功能開放時才知道怎麼對照。
+看校園研習服務
+常見問題
+Nano Banana 3 是什麼？
+Gemini 的生圖與修圖模型，Google 在 12 月 8 日發表。這次新增指定畫面中的物件只改那一塊、背景物件文字分圖層、指定十六進位色碼與字型、直接產生透明背景，原生輸出 1K 與 2K，可放大到 4K 或 8K。
+學校的 Google 帳號能用嗎？
+無法確認。官方發表文章寫 Google AI Pro for Education 訂閱者可在 Google Pics 與 Docs、Slides、Drive 試用；Education Fundamentals、Standard、Plus 沒有提到，學前到高中的學生帳號也沒有提到。
+免費帳號能用 Nano Banana 3 嗎？
+Gemini app 的發表文章寫 18 歲以上的使用者都能用，額度依訂閱方案不同。一次最多生成 4 張，AI Pro 與 Ultra 訂閱者最多 10 張。免費方案每天的實際額度，文章沒有列數字。
+用 Nano Banana 3 生的圖有浮水印嗎？
+官方寫每張生成或編輯的圖都帶看不見的 SynthID 浮水印與 C2PA 內容憑證，用來查來源與編輯紀錄。圖片匯出到簡報或印出後憑證還在不在，我們沒有測試，無法確認。
 
 ---
 

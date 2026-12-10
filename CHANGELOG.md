@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.92（2026-12-10）
+
+最新消息新增〈Nano Banana 3 新增圖層與透明背景，學校帳號能用嗎〉。逐項對 Google 官方部落格、Gemini app、Flow、Google Cloud 四篇發表文章；發表日 12/08（Google Cloud 文章標 12/09）並列。AI Pro for Education 可用 Pics 與 Docs、Slides、Drive 引原句；教育版 Fundamentals、Standard、Plus 與學生帳號官方未寫，標無法確認。文字依去 AI 味中文版流程體檢。
+
 ## v1.43.91（2026-12-10）
 
 研習專區新增 /go/1211 長榮大學 AI 研習（2026/12/11），列在歷次研習講義最上方。
