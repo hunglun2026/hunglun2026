@@ -3,6 +3,10 @@
 本網站的版本號採 SemVer（主.次.修）。單一來源是根目錄的 `VERSION` 檔，
 頁尾顯示的版本號由 `sitemap/apply-version.py` 依該檔寫入全站頁面。
 
+## v1.43.93（2026-12-10）
+
+修正 `/insights` 結構化資料：麵包屑第 1 筆被誤放一篇 Article（缺名稱，Search Console「導覽標記」回報 1 個無效項目），改回「首頁、最新消息」兩層；該篇移到文章清單，清單與頁面列表一致為 17 筆。全站 207 個麵包屑逐一檢查，只有這一頁有問題。
+
 ## v1.43.92（2026-12-10）
 
 最新消息新增〈Nano Banana 3 新增圖層與透明背景，學校帳號能用嗎〉。逐項對 Google 官方部落格、Gemini app、Flow、Google Cloud 四篇發表文章；發表日 12/08（Google Cloud 文章標 12/09）並列。AI Pro for Education 可用 Pics 與 Docs、Slides、Drive 引原句；教育版 Fundamentals、Standard、Plus 與學生帳號官方未寫，標無法確認。文字依去 AI 味中文版流程體檢。
