@@ -329,6 +329,19 @@
       </label>
 
       <label class="ct-field">
+        <span class="ct-label">從哪裡知道我們</span>
+        <select name="source" id="ctSource">
+          <option value="">不指定</option>
+          <option value="搜尋引擎">搜尋引擎（Google 等）</option>
+          <option value="AI 推薦">AI 推薦（ChatGPT、Gemini 等）</option>
+          <option value="學校或單位介紹">學校或單位介紹</option>
+          <option value="研習或活動">研習或活動</option>
+          <option value="社群媒體">社群媒體</option>
+          <option value="其他">其他</option>
+        </select>
+      </label>
+
+      <label class="ct-field">
         <span class="ct-label">詢問內容 <em class="ct-req">必填</em></span>
         <textarea name="message" id="ctMessage" rows="6" required maxlength="5000" placeholder="說明目前的狀況與想達到的目標，例如：全校 24 班想導入 Chromebook，想先了解授權與經費怎麼估。"></textarea>
       </label>
@@ -399,7 +412,7 @@
         </ul>
       </div>
     </div>
-    <div class="copyright">© 2026 鴻綸科技股份有限公司 Hunglun Technology Co., Ltd. All rights reserved. <span class="site-version">v1.43.93</span></div>  </div>
+    <div class="copyright">© 2026 鴻綸科技股份有限公司 Hunglun Technology Co., Ltd. All rights reserved. <span class="site-version">v1.43.94</span></div>  </div>
 </footer>
 <div class="contact-fab" role="complementary" aria-label="快速聯絡">
   <span class="fab-label">線上諮詢</span>
@@ -445,7 +458,10 @@
       name: form.name.value,
       email: form.email.value,
       phone: form.phone.value,
-      message: form.message.value,
+      // 後端只轉固定欄位，所以把「從哪裡知道我們」接在詢問內容最後一行，信件裡看得到
+      message: form.message.value + (form.source.value ? '
+
+[得知管道：' + form.source.value + ']' : ''),
       website: form.website.value,
       page: location.pathname + location.search
     };
